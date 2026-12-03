@@ -49,10 +49,10 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 616f285c80b32279ea75f22dabe471831153cf2b
+source-git-commit: abba8ac9f616261dfe6a0996968ff3af4bd10043
 workflow-type: tm+mt
-source-wordcount: '1461'
-ht-degree: 17%
+source-wordcount: '1351'
+ht-degree: 16%
 ---
 # 최신 Customer Journey Analytics 릴리스 정보 (2026년 10월~12월)
 
@@ -73,9 +73,7 @@ ht-degree: 17%
 | **CX Enterprise Coworker: 콘텐츠에 대해 질문하기** <br/>이제 동료 채팅을 사용하여 Content Analytics에서 콘텐츠에 대한 정확한 답변을 얻을 수 있습니다. &quot;지난 분기에 가장 많은 매출을 올린 이미지는 무엇입니까?&quot;와 같은 특정 질문이나 &quot;우선 순위를 두어야 하는 콘텐츠는 무엇입니까?&quot;와 같은 일반적인 질문을 합니다. 동료는 Content Analytics 데이터가 구성되는 방식을 이해하고 숙련된 분석가가 적용할 수 있는 보고 규칙을 적용하므로 마케터와 다른 비즈니스 사용자는 깊이 있는 Content Analytics 전문 지식 없이도 신뢰할 수 있는 결과를 얻을 수 있습니다.<p></p>자세한 내용은 [동료 채팅으로 콘텐츠에 대해 질문하기](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions)를 참조하세요. | 2026년 10월 14일 | 2026년 11월 3일 |
 | **동료의 제품 내 경험**<br/>&#x200B;이제 Analysis Workspace의 채팅 패널에서 동료가 사용할 수 있습니다. 동료는 사용자가 연 프로젝트를 컨텍스트로 사용하므로 프로젝트에 포함된 내용을 설명하지 않고도 분석에 대한 질문을 할 수 있습니다.<p>Coworker의 제품 내 경험을 사용하여 다음을 수행할 수 있습니다.</p><ul><li>열려 있는 프로젝트를 요약하고 통찰력을 찾은 다음 근본 원인 분석을 실행합니다.</li><li>자연어 프롬프트로 프로젝트를 빌드하고 편집합니다. 예를 들어, 패널 및 테이블을 추가하고, 데이터를 분류하고, 시각화 유형 및 날짜 범위를 변경하고, 세그먼트를 만들 수 있습니다.</li></ul><p>자세한 내용은 [Coworker의 제품 내 경험 사용](/help/analysis-workspace/coworker.md)을 참조하십시오.</p> | 2026년 10월 29일 | TBD |
 | **Customer Journey Analytics API: 고급 날짜 트렌드 보고서**<br/>&#x200B;새 안내서에서는 날짜 범위 비교 및 세그먼트 추가 등 날짜 트렌드 보고서의 고급 기능에 대해 설명합니다.<p>자세한 내용은 Customer Journey Analytics API 설명서의 [고급 날짜 트렌드 보고서](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced)를 참조하십시오.</p> | | 2026년 11월 1일 |
-| **Customer Journey Analytics API: 반복 보고서 자동화**<br/>&#x200B;새 안내서에서 일정에 따라 새로운 지표를 사용하여 자동화된 워크플로에 대해 반복 Customer Journey Analytics 보고서를 설정하는 방법을 설명합니다.<p>(설명서 링크는 추후 제공됩니다.)</p> | | 2026년 11월 30일 |
-| **Customer Journey Analytics API: 분류 보고서**<br/>&#x200B;간단한 분류 보고서 요청에 대해 설명하고 예를 제공하는 새 안내서입니다. 이 안내서에서는 간단한 분류와 [여러 차원 보고](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/multidim)의 차이점도 설명합니다.<p>(설명서 링크는 추후 제공됩니다.)</p> | | 2026년 11월 30일 |
-| **Customer Journey Analytics API: 데이터 보기 모범 사례**<br/>&#x200B;새 안내서에서는 여러 API 서비스에서 데이터 보기 식별자를 사용하여 작업하는 모범 사례를 설명합니다.<p>(설명서 링크는 추후 제공됩니다.)</p> | | 2026년 11월 30일 |
+
 
 
 ### Customer Journey Analytics의 수정 사항

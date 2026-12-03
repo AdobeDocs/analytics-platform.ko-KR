@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ Customer Journey Analytics 문서가 시작된 이후로 다음과 같이 업데
 
 | 기능 | 설명 |
 |---|---|
+| **2026년 12월** | |
+| 연도별 연결당 행에 대한 보호 기능 | 일부 데이터 센터에 대해 더 높은 제한으로 연도별 연결당 행에 대한 [보호 기능](/help/technotes/guardrails.md#data-transfer-limits)을 업데이트했습니다. |
 | **2026년 11월** | |
 | Customer Journey Analytics으로 업그레이드할 때 Coworker 사용 | 업그레이드 단계 생성 및 데이터 유효성 검사와 같은 새로운 Adobe CX Enterprise Coworker 기능에 대한 링크가 포함된 [Adobe Analytics에서 Customer Journey Analytics으로 업그레이드](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)가 업데이트되었습니다. |
 | 지표 중복 제거 범위 | [지표의 중복 제거 범위가 Person](/help/data-views/component-settings/metric-deduplication.md)(으)로 설정되어 전체 달력으로 지표가 평가되는 경우 적용되는 주의 사항이 제거되었습니다. 중복 제거 범위가 개인으로 설정된 지표의 경우 이제 중복 제거가 선택한 보고 기간 내에만 적용됩니다. |
