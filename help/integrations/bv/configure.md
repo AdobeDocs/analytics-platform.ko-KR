@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # 인바운드 통합 설정 및 구성
@@ -307,3 +307,8 @@ Brand Visibility은 CDN 액세스 로그를 사용하여 보트 및 자동화된
 * 의도한 CJA 연결에 데이터 세트를 추가했습니다.
 * 관련 CJA 데이터 보기 구성 요소를 구성했습니다.
 
+>[!MORELIKETHIS]
+>
+>* [Adobe Brand Visibility 소스 커넥터](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Experience Platform에 Adobe Brand Visibility 연결](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
