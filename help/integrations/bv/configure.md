@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # 인바운드 통합 설정 및 구성
@@ -40,7 +40,7 @@ CDN 액세스 로그는 각 브랜드 가시성 사이트에 대해 Adobe Brand 
 1. 브랜드 가시성이 관련 사이트에 대한 로그를 수신 및 감지하고 있습니다. 그런 다음 Experience Platform의 Adobe Brand Visibility 소스에서 사이트를 선택할 수 있습니다.
 
 BYOCDN 로그 전달은 자동화된 에이전트 트래픽 분석에 사용되는 서버측 CDN 요청 데이터를 제공합니다. 데이터는 브라우저에서 실행되는 JavaScript 태그에 따라 달라지지 않습니다. 필수
-CDN 로그 피드는 다운스트림 요약 데이터 세트에 의도된 브랜드 가시성 에이전트 트래픽 데이터가 포함되어 있는지 확인합니다. 자세한 내용은 [BYOCDN 로그 전달 참조](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)를 참조하십시오.
+CDN 로그 피드는 다운스트림 요약 데이터 세트에 의도된 브랜드 가시성 에이전트 트래픽 데이터가 포함되어 있는지 확인합니다. 자세한 내용은 [BYOCDN 로그 전달 참조](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)를 참조하십시오.
 
 ### 필수 정보
 
@@ -307,3 +307,8 @@ Brand Visibility은 CDN 액세스 로그를 사용하여 보트 및 자동화된
 * 의도한 CJA 연결에 데이터 세트를 추가했습니다.
 * 관련 CJA 데이터 보기 구성 요소를 구성했습니다.
 
+>[!MORELIKETHIS]
+>
+>* [Adobe Brand Visibility 소스 커넥터](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Experience Platform에 Adobe Brand Visibility 연결](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
