@@ -25,17 +25,23 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d9715c3da9893e1c47b702acb4daef5e666bedd7
+source-git-commit: d46b652e5cc3179fe9d76e67a7abe8e38bbe008d
 workflow-type: tm+mt
-source-wordcount: 1093
-ht-degree: 52%
-
+source-wordcount: '1297'
+ht-degree: 36%
 ---
-
 
 # Content Analytics 데이터 수집
 
-이 문서에서는 Content Analytics가 데이터를 수집하는 방법을 자세히 설명합니다.
+이 문서에서는 Content Analytics에서 데이터를 수집하는 방법에 대해 자세히 설명합니다.
+
+>[!IMPORTANT]
+>
+>Adobe Content Analytics을 구성 및 구현하고 효과적으로 컨텐츠 분석 데이터 수집을 시작할 때, 구성에서 개인 데이터가 Content Analytics에 전송되지 않도록 해야 합니다.
+>또한 민감한 개인 데이터가 Content Analytics을 통해 수집, 처리 또는 저장되지 않도록 해야 합니다.
+>수집된 정보가 Content Analytics에 적합하고 조직의 개인 정보 보호 요구 사항을 준수하는지 확인하려면 데이터 수집을 활성화하기 전에 구성을 검토하십시오.
+>
+
 
 ## 정의
 
@@ -64,10 +70,27 @@ Content Analytics 라이브러리는 다음과 같은 경우 데이터를 수집
 * 페이지 URL 및 자산 URL은 포함된 Tags 라이브러리의 일부인 [Content Analytics 웹 확장](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"}에 구성되어 있습니다.
 * 자산 URL, 자산 위치 또는 경험 위치는 [Content Analytics 모바일 확장](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/)에서 제외되지 않습니다.
 
+### 경험
+
+Content Analytics은 URL에서 생성되는 페이지의 공개 버전을 특징으로 합니다.
+
+개인화 또는 다이내믹 컨텐츠가 관련 URL 설정의 매개 변수(예: 쿼리 매개 변수)를 통해 구현되면 해당 개인화 또는 다이내믹 컨텐츠에서 발생하는 다양한 경험이 모두 캡처됩니다.
+
+프로필, 쿠키 또는 DOM 변경 사항을 기반으로 한 개인화 또는 다이내믹 콘텐츠로 인해 발생하는 경험은 캡처되지 않습니다.
+
+
+### 에셋
+
+Assets은 페이지를 볼 때 HTML에 있는 에셋 URL을 기반으로 하여 제공됩니다.
+
+페이지의 HTML에 표시되는 URL의 Assets은 모든 방문에서 검색되고 계산됩니다. 따라서 개인화 또는 다이내믹 콘텐츠로 인해 페이지의 한 버전에는 표시되지만 다른 페이지에는 표시되지 않는 이미지는 계속 표시되고, 피쳐화되고 카운트됩니다.
+
+
+
 
 ## Content Analytics 이벤트
 
-이 섹션에서는 웹 Content Analytics 이벤트에 대한 세부 사항을 자세히 설명합니다. 모바일 Content Analytics 이벤트에 대한 자세한 내용은 [경험 추적](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking/)을 참조하세요.
+이 섹션에서는 웹 Content Analytics 이벤트에 대한 세부 사항을 자세히 설명합니다. 모바일 Content Analytics 이벤트에 대한 자세한 내용은 [경험 추적](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking)을 참조하세요.
 Content Analytics 이벤트는 다음으로 구성됩니다.
 
 * 표준 필드
@@ -83,7 +106,7 @@ Content Analytics 이벤트는 다음의 시퀀스로 수집됩니다.
 1. [기록된 보기 또는 클릭](#recorded-view-or-click)입니다.
 1. Content Analytics 이벤트를 보내기 위한 [트리거](#trigger-to-send-a-content-analytics-event).
 
-Content Analytics는 이벤트를 바로 다음에 수집하는 것이 아니라, 보기 또는 클릭을 별도로 수집하여 해당 보기 또는 클릭 직후의 이벤트를 수집하는 방식으로 데이터를 수집하여 그 순서를 반영합니다. 이러한 방식을 사용하여 Content Analytics 데이터를 수집하면 수집되는 데이터 양도 줄어듭니다.
+Content Analytics은 보기 또는 클릭 바로 다음에 발생하는 이벤트를 수집하지 않고 보기 또는 클릭을 별도로 수집하는 대신 이 시퀀스에서 데이터를 수집합니다. 이러한 Content Analytics 데이터 수집 방법은 수집된 데이터의 양을 줄이기도 합니다.
 
 ### 기록된 보기 또는 클릭
 
@@ -97,7 +120,7 @@ Content Analytics는 이벤트를 바로 다음에 수집하는 것이 아니라
 
 * 에셋이 조회되었습니다.
 * Content Analytics 확장 기능 구성에 따라 에셋이 제외되지 않았습니다.
-* 링크인 에셋을 바로 클릭하면 다른 페이지로 연결됩니다.
+* 자산을 클릭합니다. 에셋에 대한 대상 URL도 기록하려면 에셋에 대한 링크가 필요하며 해당 링크를 클릭합니다.
 
 경험 보기는 다음과 같은 경우 기록됩니다.
 
@@ -124,7 +147,7 @@ Content Analytics는 이벤트를 바로 다음에 수집하는 것이 아니라
 
 >[!NOTE]
 >
->추가 Content Analytics 이벤트는 세션 또는 페이지의 이벤트 수를 기반으로 하는 바운스 비율 정의에 영향을 미칠 가능성이 가장 높습니다.
+>추가 Content Analytics 이벤트는 세션 또는 페이지의 이벤트 수를 기반으로 하는 바운스 비율 정의에 영향을 줍니다.
 >
 
 ## ID
@@ -137,10 +160,10 @@ Content Analytics은 다음과 같은 방식으로 웹 채널에 대한 ID를 �
 
 * ECID는 Content Analytics 스키마의 `identityMap` 부분에 자동으로 채워집니다.
 * `identityMap`에 다른 ID 값이 필요한 경우 Web SDK 확장 내의 `onBeforeEventSend` 콜백에서 이러한 값을 설정해야 합니다.
-* 스키마는 시스템 소유이므로 필드 기반 결합은 지원되지 않습니다. 따라서 필드 기반 결합을 지원하기 위해 스키마에 다른 필드를 추가할 수 없습니다
+* 스키마는 시스템에서 관리하므로 필드 기반 결합은 지원되지 않습니다. 필드 기반 결합을 지원하기 위해 스키마에 다른 필드를 추가할 수 없습니다.
 
 
-Content Analytics ID 데이터와 Web SDK 데이터 ID 데이터가 필드 수준에서 올바르게 결합되는지 확인하려면 이벤트 보내기 [&#128279;](https://experienceleague.adobe.com/ko/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"} 콜백 전에 Web SDK on을(를) 수정하십시오.
+Content Analytics ID 데이터와 Web SDK ID 데이터가 필드 수준에서 올바르게 결합되는지 확인하려면 이벤트 보내기 [&#128279;](https://experienceleague.adobe.com/ko/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"} 콜백 전에 Web SDK on을(를) 수정합니다.
 
 1. Adobe Experience Platform Web SDK 확장 및 Adobe Content Analytics 확장이 포함된 **[!UICONTROL 태그]** 속성으로 이동합니다.
 1. ![플러그](/help/assets/icons/Plug.svg) **[!UICONTROL 확장]**&#x200B;을 선택합니다.
