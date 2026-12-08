@@ -107,19 +107,19 @@ Marketo 및 Customer Journey Analytics 데이터를 연결하려면 관련 데�
 1. 제한되어 있지만 표시 가능한 양의 데이터를 가져오려면 좁은 데이터 범위를 정의하십시오.
 1. Workspace에서 데이터 보기 및 보고서 설정을 통해 결합을 확인합니다. 자세한 내용은 아래 단계를 참조하십시오.
 
-데이터 수집 및 ID 관리의 안정적인 동작을 제공하려면 Experience Platform 설명서의 [개인 데이터 세트에서 활동 데이터 세트로 ECID 매핑 마이그레이션](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}을 참조하십시오.
+데이터 수집 및 ID 관리의 안정적인 동작을 제공하려면 Experience Platform 설명서의 [개인 데이터 세트에서 활동 데이터 세트로 ECID 매핑 마이그레이션](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}을 참조하십시오.
 
 +++
 
 +++Marketo 소스 데이터 필드를 XDM 대상에 매핑
 
-[사용자](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 및 [활동](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 오브젝트를 해당 XDM 스키마 대상 필드에 매핑합니다.
+[사용자](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 및 [활동](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 오브젝트를 해당 XDM 스키마 대상 필드에 매핑합니다.
 
 +++
 
 +++Marketo 데이터를 Adobe Experience Platform에 수집
 
-[Marketo Engage 커넥터](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)를 사용하여 Marketo에서 Experience Platform으로 데이터를 가져오고 Experience Platform 애플리케이션을 사용하여 이 데이터를 최신 상태로 유지하십시오.
+[Marketo Engage 커넥터](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)를 사용하여 Marketo에서 Experience Platform으로 데이터를 가져오고 Experience Platform 애플리케이션을 사용하여 이 데이터를 최신 상태로 유지하십시오.
 
 +++
 
