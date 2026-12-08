@@ -47,25 +47,25 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # Marketo Engage 데이터에 대한 보고서
 
-Experience Platform의 사용 가능한 Marketo Engage 데이터 세트를 활용하여 B2B 마케터에게 중요한 분석 및 보고 솔루션을 제공할 수 있습니다. 그런 다음 Customer Journey Analytics에서 이러한 데이터 세트에 대해 보고합니다.
+B2B 마케터에게 중요한 분석 및 보고 솔루션을 제공하려면 Experience Platform에서 사용 가능한 Marketo Engage 데이터 세트를 활용하십시오. 그런 다음 Customer Journey Analytics에서 이러한 데이터 세트에 대해 보고합니다.
 
 다음 사항에 주의하십시오.
 
 * Marketo Engage 보고는 Marketo에서 직접 마케팅 프로그램을 측정하고 최적화하는 데 가장 적합하며, 빠르고 처방적이며 마케터에게 친숙합니다.
-* Customer Channel Analytics는 Marketo 데이터를 포함하여(그러나 이에 제한되지 않음) 여러 채널, 제품 및 비즈니스 단위에 걸쳐 있는 고객 여정을 위해 훨씬 광범위한 사용자 정의 가능한 분석 솔루션을 제공합니다.
+* Customer Journey Analytics은 Marketo 데이터를 포함하되 이에 국한되지 않는 여러 채널, 제품 및 비즈니스 단위에 걸쳐 있는 고객 여정을 위해 훨씬 광범위한 사용자 정의 가능한 분석 솔루션을 제공합니다.
 
 자세한 내용은 [보고 비교](#reporting-comparison)를 참조하십시오.
 
 >[!NOTE]
 >
->Marketo Engage 데이터에서 더 많은 가치를 얻기 위해 [Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)을(를) 고려할 수 있습니다. Marketo Engage 데이터 세트를 계정 및 조회 데이터 세트와 결합할 수 있습니다. Customer Journey Analytics B2B edition의 계정 및 기회 수준에 대해 보고합니다.
+>Marketo Engage 데이터에서 더 많은 가치를 얻으려면 [Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)을(를) 고려하십시오. Marketo Engage 데이터 세트를 계정 및 조회 데이터 세트와 결합할 수 있습니다. Customer Journey Analytics B2B edition의 계정 및 기회 수준에 대해 보고합니다.
 >
 
 
@@ -96,28 +96,30 @@ Marketo 및 Customer Journey Analytics 데이터를 연결하려면 관련 데�
 그래프 기반 결합은 다음과 같은 이유로 Marketo 및 Customer Journey Analytics 데이터를 연결하는 실행 가능한 솔루션입니다.
 
 * 웹 이벤트 데이터는 모든 행에 영구 ID를 갖습니다(예: ECID).
-* Marketo 데이터에는 Munckin ID, ECID 및 이메일이 있는 데이터의 안정적인 ID가 있습니다.
+* Marketo 데이터는 Munchkin ID, ECID 및 이메일을 사용하는 데이터에 신뢰할 수 있는 ID가 있습니다.
 * 그래프 기반 결합은 ECID를 Munchkin ID, 이메일 또는 Marketo 데이터에서 사용할 수 있는 다른 ID에 결정적으로 브리지합니다.
 * 그래프 기반 결합은 명시적으로 구성된 ID 그래프 연결 규칙 및 네임스페이스를 사용합니다.
 
-이 ID 전략을 확인하려면 제어된 그래프 기반 스티칭 파일럿을 실행해야 합니다.
+이 ID 전략을 확인하려면 제어된 그래프 기반 스티칭 파일럿을 실행합니다.
 
-1. ECID를 Marketo의 사용자 지정 필드로 추가하고 사용자 지정 필드를 Marketo Engage 데이터 수집을 위한 munckin.js 클라이언트측 JavaScript 코드에 추가합니다.
+1. ECID를 Marketo의 사용자 지정 필드로 추가하고 사용자 지정 필드를 Marketo Engage 데이터 수집을 위한 munchkin.js 클라이언트측 JavaScript 코드에 추가합니다.
 1. 최소 Marketo 데이터 세트와 웹 이벤트 데이터 세트를 모두 포함하는 임시 고객 여정 연결을 설정하십시오.
-1. 제한적이지만 표현할 수 있는 양의 데이터를 가져올 수 있는 좁은 데이터 범위를 정의합니다.
+1. 제한되어 있지만 표시 가능한 양의 데이터를 가져오려면 좁은 데이터 범위를 정의하십시오.
 1. Workspace에서 데이터 보기 및 보고서 설정을 통해 결합을 확인합니다. 자세한 내용은 아래 단계를 참조하십시오.
+
+데이터 수집 및 ID 관리의 안정적인 동작을 제공하려면 Experience Platform 설명서의 [개인 데이터 세트에서 활동 데이터 세트로 ECID 매핑 마이그레이션](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}을 참조하십시오.
 
 +++
 
 +++Marketo 소스 데이터 필드를 XDM 대상에 매핑
 
-[사용자](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 및 [활동](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 오브젝트를 해당 XDM 스키마 대상 필드에 매핑합니다.
+[사용자](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 및 [활동](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) 오브젝트를 해당 XDM 스키마 대상 필드에 매핑합니다.
 
 +++
 
 +++Marketo 데이터를 Adobe Experience Platform에 수집
 
-[Marketo Engage 커넥터](https://experienceleague.adobe.com/ko/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)를 사용하여 Marketo에서 Experience Platform으로 데이터를 가져오고 Experience Platform 응용 프로그램을 사용하여 이 데이터를 최신 상태로 유지하십시오.
+[Marketo Engage 커넥터](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)를 사용하여 Marketo에서 Experience Platform으로 데이터를 가져오고 Experience Platform 애플리케이션을 사용하여 이 데이터를 최신 상태로 유지하십시오.
 
 +++
 
@@ -130,7 +132,7 @@ Experience Platform 데이터 세트에 대해 보고하려면 먼저 Experience
 
 +++하나 이상의 데이터 보기 만들기
 
-[데이터 보기](/help/data-views/data-views.md)는 Customer Journey Analytics와 관련된 컨테이너입니다. 이를 통해 연결에서 데이터를 해석하는 방법을 결정할 수 있습니다. Analysis Workspace에서 사용할 수 있는 모든 차원과 지표, 즉 이 경우 Marketo 관련 지표와 차원을 지정합니다. 또한 해당 차원과 지표가 데이터를 가져오는 열도 지정합니다. 데이터 보기는 Analysis Workspace의 데이터에 대한 보고 준비에 따라 정의됩니다.
+[데이터 보기](/help/data-views/data-views.md)는 Customer Journey Analytics와 관련된 컨테이너입니다. 이를 통해 연결에서 데이터를 해석하는 방법을 결정할 수 있습니다. Marketo 관련 지표 및 차원을 포함하여 Analysis Workspace에서 사용할 수 있는 모든 차원 및 지표를 지정합니다. 또한 해당 차원과 지표가 데이터를 가져오는 열도 지정합니다. 데이터 보기는 Analysis Workspace에서 보고를 준비하도록 정의됩니다.
 
 +++ 
 
@@ -153,7 +155,7 @@ B2B/B2P CDP를 보유한 고객은 Customer Journey Analytics에서 B2C 스타�
 
    ![이벤트 및 workEmail.Address 및 웹 페이지 보기를 표시하는 자유 형식 테이블.](../assets/marketo-freeform2.png)
 
-Customer Journey Analytics의 Marketo Engage 데이터는 Marketo Engage에 있는 보고서에 표시되는 내용과 다를 수 있습니다.
+Customer Journey Analytics의 Marketo Engage 데이터는 Marketo Engage의 보고서와 다를 수 있습니다.
 
 +++
 
@@ -180,7 +182,7 @@ Customer Journey Analytics은 Adobe Experience Platform에 구축된 고급 크�
 * 여러 채널 및 터치포인트에서 고급 고객 여정 매핑.
 * 온라인 및 오프라인 데이터의 복잡한 세그먼테이션 및 혼합.
 * 경영진 수준 및 운영 보고를 위한 맞춤형 KPI 대시보드.
-* 전체론적 속성 모델링(단순히 디지털이나 이메일을 넘어).
+* 속성 모델링(디지털 또는 이메일 이상).
 
 
 ### Marketo Engage
