@@ -1274,7 +1274,7 @@ Customer Journey Analytics는 다음과 같은 기본 컨테이너 모델을 사
 
 ## 사용 사례 {#lookup-uc}
 
-고객이 Adobe Target을 통해 표시된 개인화된 배너를 클릭할 때 수집된 활동 ID를 사용하여 활동 이름을 조회하고자 합니다. 활동 ID와 활동 이름이 포함된 Target용 Analytics(A4T) 활동과 함께 조회 데이터 세트를 사용하고자 합니다.
+고객이 Adobe Target을 통해 표시된 개인화된 배너를 클릭할 때 수집된 활동 ID를 사용하여 활동 이름을 조회하고자 합니다. 활동 ID와 활동 이름이 포함된 Analytics for Target(A4T) 활동과 함께 조회 데이터 세트를 사용하고자 합니다.
 
 ### A4T 조회 데이터 세트 {#lookup-uc-lookup}
 
