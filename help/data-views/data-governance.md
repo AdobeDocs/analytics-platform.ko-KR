@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 65%
-
+source-wordcount: '780'
+ht-degree: 64%
 ---
-
 # 레이블, 정책 및 마케팅 작업
 
 Experience Platform에서 데이터 세트를 생성할 때 데이터 세트의 일부 또는 모든 요소에 대한 [데이터 사용 레이블](https://experienceleague.adobe.com/ko/docs/experience-platform/data-governance/labels/reference)을 생성할 수 있습니다. Customer Journey Analytics에서 이러한 레이블과 정책을 볼 수 있습니다.
@@ -50,11 +48,11 @@ Experience Platform에서 데이터 세트를 생성할 때 데이터 세트의 
 
 | 레이블 | 마케팅 액션 | 정의 |
 |---------|----------|---------|
-| `C2` | [!UICONTROL 서드파티로 내보내기] | 레이블 및 관련 마케팅 작업은 해당 DULE 정책이 활성화된 경우 데이터를 서드파티에 내보낼 수 없음을 나타냅니다. |
-| `C3` | [!UICONTROL 직접 식별 가능한 데이터와 결합] | 레이블 및 관련 마케팅 작업은 해당 DULE 정책이 활성화된 경우 데이터를 직접 식별 가능한 정보와 결합하거나 사용할 수 없음을 나타냅니다. |
-| `C8` | [!UICONTROL Analytics] | 레이블 및 관련 마케팅 작업은 해당 DULE 정책이 활성화된 경우 데이터를 조직의 웹 사이트 또는 앱의 분석에 사용할 수 없음을 나타냅니다. |
-| `C9` | [!UICONTROL 데이터 과학] | 해당 DULE 정책이 활성화된 경우 레이블 및 관련 마케팅 작업은 데이터 과학 워크플로우에서 데이터를 사용할 수 없음을 나타냅니다. |
-| `C12` | [!UICONTROL 데이터 내보내기] | 레이블 및 관련 마케팅 작업은 해당 DULE 정책이 활성화된 경우 이 방식으로 레이블이 지정된 스키마 필드를 Customer Journey Analytics(보고, 내보내기, API 등을 통해)에서 내보내거나 다운로드할 수 없음을 의미합니다. |
+| `C2` | [!UICONTROL 서드파티로 내보내기] | 해당 데이터 사용 레이블 정책이 활성화된 경우 레이블 및 관련 마케팅 작업은 데이터를 서드파티로 내보낼 수 없음을 나타냅니다. |
+| `C3` | [!UICONTROL 직접 식별 가능한 데이터와 결합] | 레이블 및 관련 마케팅 작업은 해당 데이터 사용 레이블 정책이 활성화된 경우 데이터를 직접 식별할 수 있는 정보와 결합하거나 다른 방식으로 사용할 수 없음을 의미합니다. |
+| `C8` | [!UICONTROL Analytics] | 레이블 및 관련 마케팅 작업은 해당 데이터 사용 레이블 정책이 활성화된 경우 데이터를 조직의 웹 사이트 또는 앱의 분석에 사용할 수 없음을 나타냅니다. |
+| `C9` | [!UICONTROL 데이터 과학] | 해당 데이터 사용 레이블 정책이 활성화된 경우 레이블 및 관련 마케팅 작업은 데이터 과학 워크플로우에서 데이터를 사용할 수 없음을 나타냅니다. |
+| `C12` | [!UICONTROL 데이터 내보내기] | 레이블 및 관련 마케팅 작업은 해당 데이터 사용 레이블 정책이 활성화된 경우 이 방식으로 레이블이 지정된 스키마 필드를 Customer Journey Analytics(보고, 내보내기, API 등을 통해)에서 내보내거나 다운로드할 수 없음을 의미합니다. |
 
 >[!NOTE]
 >

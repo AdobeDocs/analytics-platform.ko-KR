@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Content Analytics의 개요
 
@@ -105,7 +103,7 @@ Content Analytics은 웹 및 모바일 이미지 보기 데이터와 Experience 
 
 >[!NOTE]
 >
->Privacy 및 Security Shield 추가 기능에 라이선스를 부여한 경우 DULE 레이블 지정 또는 고객 관리 키에는 Content Analytics이 적용되는 경험 및 자산이 포함되지 않습니다. 또한 Content Analytics는 HIPAA-Ready 서비스가 아닙니다.
+>Privacy 및 Security Shield 추가 기능에 라이선스를 부여한 경우 데이터 사용 레이블 또는 고객 관리 키는 Content Analytics이 적용되는 경험 및 에셋을 포함하지 않습니다. 또한 Content Analytics는 HIPAA-Ready 서비스가 아닙니다.
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Content Analytics은 웹 및 모바일 이미지 보기 데이터와 Experience 
 >
 >[Content Analytics 보고](report/report.md)
 >[Content Analytics 구성](config/configuration.md)
->[Customer Journey Analytics에서 바운스 및 바운스 비율 계산](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=ko&lang=ko)
+>[Customer Journey Analytics에서 바운스 및 바운스 비율 계산](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722)
 >
 
