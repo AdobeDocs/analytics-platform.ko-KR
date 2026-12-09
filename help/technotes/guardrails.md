@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
-source-wordcount: '2441'
+source-wordcount: '2491'
 ht-degree: 9%
 ---
 # Customer Journey Analytics 보호 기능
@@ -88,13 +88,9 @@ ht-degree: 9%
 | 패널당 시각화 | 25 | 시스템 강제 보호 | 패널당 최대 [시각화](../analysis-workspace/home.md#visualizations) 수. |
 | 자유 형식 테이블당 파생 필드 | 5 | 시스템 강제 보호 | 단일 자유 형식 테이블에 있는 다양한 파생 필드의 최대 수입니다. |
 | 프로젝트당 댓글 | 1,000 | 시스템 강제 보호 | 프로젝트당 최대 댓글 수. |
-| 프로젝트당 댓글 | 1,000 | 시스템 강제 보호 | 프로젝트당 최대 댓글 수. |
 | 댓글당 답글 수 | 100 | 시스템 강제 보호 | 댓글당 최대 회신 수. |
 | 댓글당 이미지 수 | 5 | 시스템 강제 보호 | 댓글당 최대 이미지 수. |
 | 이미지 크기 | 2 | 시스템 강제 보호 | 이미지당 최대 업로드 크기(MB). |
-| 댓글당 답글 수 | 100 | 시스템 강제 보호 | 댓글당 최대 회신 수. |
-| 댓글당 이미지 수 | 5 | 시스템 강제 보호 | 댓글당 최대 이미지 수. |
-| 이미지 크기 | 2 | 시스템 강제 보호 | 이미지당 최대 업로드 크기(MB) |
 
 {style="table-layout:auto"}
 
@@ -144,8 +140,8 @@ Experience Platform [실시간 고객 데이터 플랫폼 보호](https://experi
 | 이름 | 값 | 제한 유형 | 설명 |
 |---|--:|---|---|
 | 프로젝트 | 50,000 | 시스템 강제 보호 | 조직의 최대 프로젝트 수. |
-| 데이터 보기 | 5,000 | 시스템 강제 보호 | 조직의 최대 [데이터 보기](../data-views/data-views.md) 수입니다. |
-| 데이터 보기 | 500-1000 | 시스템 강제 보호 | 연결에 대한 최대 데이터 보기 수. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
+| 조직당 데이터 보기 | 5,000 | 시스템 강제 보호 | 조직의 최대 [데이터 보기](../data-views/data-views.md) 수입니다. |
+| 연결당 데이터 보기 수 | 500-1000 | 시스템 강제 보호 | 연결에 대한 최대 데이터 보기 수. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
 | 데이터 세트 | 100 | 시스템 강제 보호 | 연결당 최대 [데이터 세트 수](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html?lang=ko). |
 | 연결 | 1000 | 시스템 강제 보호 | 조직의 최대 [연결](../connections/overview.md) 수입니다. |
 | 연결 제목 | 500 | 시스템 강제 보호 | 연결 제목의 최대 문자 수입니다. |
@@ -204,7 +200,7 @@ Experience Platform [데이터 집합 내보내기 보호](https://experiencelea
 |---|--:|---|---|
 | 결합된 데이터 세트 | 5 - 50 | 시스템 강제 보호 | 고객당 결합된 최대 데이터 세트 수. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
 | 채우기 길이 | 6 - 25 | 시스템 강제 보호 | 데이터 채우기의 최대 개월 수. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
-| 전환 확인 기간/재생 빈도 | 1/1 - 30/7 | 시스템 강제 보호 | 최대 전환 확인 기간(일) / 재생 빈도. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
+| 재생 창/재생 빈도 | 1/1 - 30/7 | 시스템 강제 보호 | 최대 전환 확인 기간(일) / 재생 빈도. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
 
 {style="table-layout:auto"}
 
@@ -215,7 +211,17 @@ Experience Platform [데이터 집합 내보내기 보호](https://experiencelea
 |---|--:|---|---|
 | 결합된 데이터 세트 | 15 - 50 | 시스템 강제 보호 | 고객당 결합된 최대 데이터 세트 수. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
 | 채우기 길이 | 6 - 25 | 시스템 강제 보호 | 데이터 채우기의 최대 개월 수. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
-| 전환 확인 기간/재생 빈도 | 1/1 - 30/7 | 시스템 강제 보호 | 최대 전환 확인 기간(일) / 재생 빈도. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
+| 재생 창/재생 빈도 | 1/1 - 30/7 | 시스템 강제 보호 | 최대 전환 확인 기간(일) / 재생 빈도. 값은 Customer Journey Analytics 패키지에 따라 다릅니다(제품 설명 참조). |
+
+
+## 계정 간 B2B 사람 결합
+
+| 이름 | 값 | 제한 유형 | 설명 |
+|---|--:|---|---|
+| 단기 재생 기간 / 재생 빈도 | 7/7 | 시스템 강제 보호 | 전환 확인 기간(일) / 재생 빈도(일). 매주 [B2B 계정 연결](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule)이 지난 7일 동안의 데이터를 업데이트합니다. |
+| 장기 재생 기간/재생 빈도 | 3 - 6개월/매월 | 시스템 강제 보호 | 매월 계정 결합에 대한 B2B 사람은 지난 3개월(Prime) 또는 6개월(Ultimate)의 데이터를 업데이트합니다. |
+
+{style="table-layout:auto"}
 
 
 ## 세그먼트 및 계산된 지표
@@ -295,8 +301,7 @@ Experience Platform [데이터 집합 내보내기 보호](https://experiencelea
 | 이름 | 값 | 제한 유형 | 설명 |
 |---|--:|---|---|
 | BPP(보고 가능한 사업가 프로필) 보고 가능한 행 | 100만 | 성능 보호 | 1000개의 보고 가능한 비즈니스 사용자 프로필당 평균 보고 가능한 행입니다. |
-
-
+| 계정당 보고 가능한 행 | 100만 ~ 300만 | 성능 보호 | 지정된 달에 계정당 보고 가능한 최대 행 수(소프트 제한). |
 
 
 ## 지연

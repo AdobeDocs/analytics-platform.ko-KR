@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Customer journeys
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 1%
@@ -104,7 +104,7 @@ CDC를 사용할 수 있는 데이터 미러링된 데이터 세트의 소스 �
 
 XDM [스키마](https://experienceleague.adobe.com/ko/docs/experience-platform/xdm/schema/composition) 및 [필드 그룹](https://experienceleague.adobe.com/ko/docs/experience-platform/xdm/schema/composition#field-group)과(와) 같은 기본 개념에서 필드 그룹 내의 정의된 [필드](https://experienceleague.adobe.com/ko/docs/experience-platform/xdm/schema/composition#field)은(는) 필드 그룹이 사용되는 모든 데이터 세트에서 해당 레이블을 전파합니다. 예를 들어 필드 그룹 `identities`의 전자 메일 필드 `emailID`은(는) 필드 그룹 `identities`이(가) 사용되는 모든 데이터 세트에서 동일하게 레이블이 지정됩니다.
 
-관계형 스키마에서 열 이름은 독립적입니다. `customers` 테이블의 `email` 열은 `prospects` 테이블의 `email` 열과 독립적이며 서로 다릅니다. 이 동작은 레이블(예: DULE 사용 레이블, 정책)이 미러된 데이터 세트의 필드에 개별적으로 적용되어야 함을 의미합니다. 위의 예제를 기반으로 `customers` 데이터 세트의 `email` 필드와 `prospects` 데이터 세트의 `email` 필드 모두에 레이블을 적용해야 합니다.
+관계형 스키마에서 열 이름은 독립적입니다. `customers` 테이블의 `email` 열은 `prospects` 테이블의 `email` 열과 독립적이며 서로 다릅니다. 이 동작은 레이블(예: 데이터 사용 레이블, 정책)을 미러링된 데이터 세트의 필드에 개별적으로 적용해야 함을 의미합니다. 위의 예제를 기반으로 `customers` 데이터 세트의 `email` 필드와 `prospects` 데이터 세트의 `email` 필드 모두에 레이블을 적용해야 합니다.
 
 거버넌스 차이는 다음과 같은 영향을 줍니다.
 

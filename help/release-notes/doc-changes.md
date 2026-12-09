@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - 설명서 업데이트
@@ -70,6 +70,7 @@ Customer Journey Analytics 문서가 시작된 이후로 다음과 같이 업데
 | 기능 | 설명 |
 |---|---|
 | **2026년 12월** | |
+| B2B 사용자가 계정 결합을 위한 보호 기능 | 계정당 보고 가능한 행 및 B2B 사용자에 대한 [보호 기능](/help/technotes/guardrails.md)을 추가하여 전환 확인 기간 및 재생 빈도를 계산했습니다. 또한 중복 행을 제거하고 데이터 보기 가드레일의 이름을 명확히 했습니다. |
 | 연도별 연결당 행에 대한 보호 기능 | 일부 데이터 센터에 대해 더 높은 제한으로 연도별 연결당 행에 대한 [보호 기능](/help/technotes/guardrails.md#data-transfer-limits)을 업데이트했습니다. |
 | **2026년 11월** | |
 | Customer Journey Analytics으로 업그레이드할 때 Coworker 사용 | 업그레이드 단계 생성 및 데이터 유효성 검사와 같은 새로운 Adobe CX Enterprise Coworker 기능에 대한 링크가 포함된 [Adobe Analytics에서 Customer Journey Analytics으로 업그레이드](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)가 업데이트되었습니다. |
