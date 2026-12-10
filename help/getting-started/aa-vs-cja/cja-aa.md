@@ -81,10 +81,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3089'
-ht-degree: 97%
+source-wordcount: '3125'
+ht-degree: 96%
 ---
 # Customer Journey Analytics 기능 지원
 
@@ -130,7 +130,7 @@ ht-degree: 97%
 | **예외 항목 탐지** | 전체 지원 |
 | **자산 이전** | 전체 지원 |
 | **속성 기능** | 전체 지원 |
-| **봇 탐지** | [전체 지원](https://experienceleague.adobe.com/ko/docs/experience-platform/datastreams/bot-detection) |
+| **봇 탐지** | 전체 지원 [데이터 스트림 보트 검색](https://experienceleague.adobe.com/ko/docs/experience-platform/datastreams/bot-detection)은(는) 보트 데이터를 포함하거나 제외할 세그먼트를 만들 수 있도록 `botDetection.score` 필드의 각 이벤트에 보트 점수를 추가합니다. [단순 보트 탐지](/help/data-views/derived-fields/derived-fields.md#botdetection) 파생 필드 템플릿을 사용할 수도 있습니다. |
 | **계산된 지표** | 전체 지원. 기존 Analysis Workspace의 계산된 지표는 Customer Journey Analytics에 포팅되지 않습니다. |
 | **캘린더 이벤트** | 전체 지원. 캘린더 이벤트가 Workspace의 [주석](/help/components/annotations/overview.md)으로 구현되었습니다. |
 | **CSV 다운로드** | 전체 지원 |
