@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # 파생 필드 {#derived-fields}
 
@@ -392,6 +392,8 @@ ht-degree: 98%
 ### 간단한 봇 감지 {#botdetection}
 
 이 함수 템플릿은 간단한 봇 식별을 구현합니다.
+
+[데이터스트림 보트 탐지](https://experienceleague.adobe.com/ko/docs/experience-platform/datastreams/bot-detection)가 활성화된 Edge Network을 통해 데이터를 수집하는 경우 이벤트에 직접 세그먼트화할 수 있는 보트 점수가 이미 포함되어 있습니다. [설정(세그먼트)](/help/data-views/create-dataview.md#segment-settings)을 참조하세요.
 
 +++ 세부 사항
 

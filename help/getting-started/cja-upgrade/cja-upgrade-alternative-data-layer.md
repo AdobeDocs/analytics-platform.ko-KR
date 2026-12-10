@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # 업그레이드 대안: 데이터 레이어를 Customer Journey Analytics로 전송 {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ XDM 개체를 사용하여 데이터를 수집하는 대신 전체 데이터 레
 전체 데이터 레이어를 Customer Journey Analytics으로 전송하는 기본 단계는 다음과 같습니다.
 
 1. 원하는 시점에 Adobe로 데이터를 전송하도록 구현을 구성하고 JSON 페이로드를 전체 데이터 레이어로 구성합니다.
+
+   사이트에서 Adobe 클라이언트 데이터 레이어를 사용하는 경우 `data` 개체에 계산된 상태를 보냅니다. [데이터 스트림에서 매핑할 데이터 레이어 보내기](https://experienceleague.adobe.com/ko/docs/experience-platform/collection/acdl/web-sdk#data)를 참조하십시오.
 
 1. 모든 데이터 레이어 요소를 원하는 XDM 필드에 매핑합니다.
 

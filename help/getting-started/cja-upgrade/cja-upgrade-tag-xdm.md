@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # 태그에 XDM 데이터 수집 논리 추가 {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ ht-degree: 95%
 
      ![페이지 정보를 사용하여 날짜 요소 만들기](assets/create-dataelement-1.png)
 
-     또는 데이터 레이어의 변수 값(예: `pageName` 및 [!UICONTROL JavaScript 변수] 데이터 요소 유형)을 사용하여 데이터 요소를 정의할 수 있습니다.
-
-     ![JavaScript 변수를 사용하여 데이터 요소 만들기](assets/create-dataelement-2.png)
+     또는 사이트에서 [Adobe 클라이언트 데이터 레이어](https://experienceleague.adobe.com/ko/docs/experience-platform/collection/acdl/overview)를 사용하는 경우 데이터 레이어의 값을 대신 사용할 수 있습니다. Adobe 클라이언트 데이터 레이어 확장을 설치한 다음 [데이터 레이어 계산 상태](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) 데이터 요소 유형을 `page.name`과(와) 같은 경로와 함께 사용합니다.
 
 1. **[!UICONTROL 저장]**&#x200B;을 선택합니다.
 

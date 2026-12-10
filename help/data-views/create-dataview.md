@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # 데이터 보기 만들기 또는 편집
 
@@ -363,7 +363,7 @@ Data Insights Agent에 대한 데이터 보기를 활성화하려면 **[!UICONTR
 
    ![데이터 보기 설정](assets/dataview-settings.png)
 
-1. 전체 데이터 보기에 적용할 세그먼트를 구성합니다. 아래 [설정(세그먼트)](#settings-filters)을 참조하십시오.
+1. 전체 데이터 보기에 적용할 세그먼트를 구성합니다. 아래 [설정(세그먼트)](#segment-settings)을 참조하십시오.
 1. 세션 시간 제한 및 지표를 구성합니다. 아래 [세션 설정](#session-settings)을 참조하십시오.
 
 1. 신규 또는 기존 데이터 보기 구성을 계속하려면 **[!UICONTROL 저장 후 계속]**&#x200B;을 선택합니다. 기존 데이터 보기 구성을 저장하려면 **[!UICONTROL 저장]**&#x200B;을 선택합니다.
@@ -371,6 +371,8 @@ Data Insights Agent에 대한 데이터 보기를 활성화하려면 **[!UICONTR
 ### 설정(세그먼트) {#segment-settings}
 
 전체 데이터 보기에 적용되는 세그먼트를 추가할 수 있습니다. 이 세그먼트는 작업 영역에서 실행하는 모든 보고서에 적용됩니다. 왼쪽 레일의 구성 요소에서 **[!UICONTROL 세그먼트 추가]** 필드로 세그먼트를 드래그합니다.
+
+예를 들어 [데이터스트림 보트 탐지](https://experienceleague.adobe.com/ko/docs/experience-platform/datastreams/bot-detection)가 활성화된 Edge Network을 통해 데이터를 수집하는 경우 각 이벤트에는 `botDetection.score` 필드의 `0`부터 `1`까지의 보트 점수가 포함됩니다. 이 필드를 데이터 보기에 지표로 추가한 다음 해당 지표가 선택한 임계값보다 크거나 같은 이벤트를 제외하는 세그먼트를 만듭니다. 이 데이터 보기를 사용하는 모든 보고서에서 보트 트래픽을 제외하려면 여기에 해당 세그먼트를 추가하십시오.
 
 ### 세션 설정
 
