@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # 연결 만들기 또는 편집 {#create-or-edit-a-connection}
 
@@ -194,12 +195,12 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-연결 생성과 편집 워크플로 환경은 모든 데이터 세트 및 연결 구성 설정을 보조 워크플로와 함께 화면 중앙으로 가져옵니다. 상세한 데이터 세트 선택, 구성 및 검토 경험을 제공합니다. 잘못된 연결 구성의 위험을 줄이기 위해 [데이터 세트 유형](#dataset-types), 크기, 스키마, 데이터 세트 ID, 배치 상태, 채우기 상태, ID 등과 같은 중요한 정보를 제공할 수 있습니다. 다음은 기능에 대한 개요입니다.
+연결 생성과 편집 워크플로 환경은 모든 데이터 세트 및 연결 구성 설정을 보조 워크플로와 함께 화면 중앙으로 가져옵니다. 워크플로우는 자세한 데이터 세트 선택, 구성 및 검토 경험을 제공합니다. 워크플로우에서는 구성 오류를 줄이기 위해 [데이터 세트 유형](#dataset-types), 크기, 스키마, ID, 상태 및 ID와 같은 중요한 정보를 지정할 수 있습니다. 다음은 기능에 대한 개요입니다.
 
 * 연결을 생성할 때 롤링 데이터 보존 기간을 활성화할 수 있습니다.
 * 연결에서 데이터 세트를 추가하거나 제거할 수 있습니다. (데이터 세트를 제거하면 연결에서 데이터 세트가 제거되고 연결된 모든 데이터 보기 및 기본 Analysis Workspace 프로젝트에 영향을 미칩니다.)
 * 각 데이터 세트에 대해 데이터 채우기를 활성화하고 요청할 수 있습니다.
-* 예를 들어 데이터 세트를 편집하여 다른 채우기를 요청할 수 있습니다.
+* 다른 채우기를 요청하려면 데이터 세트를 편집할 수 있습니다.
 * 각 데이터 세트에 대한 기존 데이터를 가져올 수 있습니다.
 
 
@@ -296,7 +297,7 @@ ht-degree: 90%
    | **[!UICONTROL 기본 ID]** | 연결에 적합한 기본 ID를 선택합니다. <ul><li>B2C 시나리오에서 일반적으로 사용하는 개인 기반 연결의 경우, ![사용자](/help/assets/icons/User.svg) **[!UICONTROL 개인]**&#x200B;입니다.</li><li> B2B 시나리오에서 일반적으로 사용하는 계정 기반 연결을 위한 ![Building](/help/assets/icons/Building.svg) **[!UICONTROL 계정]**&#x200B;입니다.</li></ul>연결에 데이터 세트를 하나 이상 추가하는 즉시 기본 ID를 더 이상 변경할 수 없습니다. <br/>기본 ID를 선택하면 연결의 개인 기반 또는 계정 기반 여부가 정의됩니다. 연결 기반은 특정 데이터 세트 유형에 사용할 수 있는 [설정](#dataset-settings)을 결정합니다. |
    | **[!UICONTROL 선택 가능한 컨테이너]** | ![Building](/help/assets/icons/Building.svg) **[!UICONTROL 계정]**&#x200B;을 **[!UICONTROL 기본 ID]**&#x200B;로 선택한 경우, 선택 가능한 컨테이너를 선택합니다.<ul><li>**[!UICONTROL 글로벌 계정]**: 연결에서 글로벌 계정의 구성을 활성화합니다.</li><li>**[!UICONTROL 기회]**: 연결에서 기회의 구성을 활성화합니다.</li><li>**[!UICONTROL 구매 그룹]**: 연결에서 구매 그룹의 구성을 활성화합니다.</li><ul> |
    | **[!UICONTROL 샌드박스]** | 연결을 만들 데이터 세트가 포함된 Experience Platform의 샌드박스를 선택합니다.<p>Adobe Experience Platform은 디지털 경험 애플리케이션을 개발하고 발전시키는 데 도움이 되는 단일 Platform 인스턴스를 별도의 가상 환경으로 분할하는 [샌드박스](https://experienceleague.adobe.com/ko/docs/experience-platform/sandbox/home)를 제공합니다. 샌드박스를 데이터 세트가 포함된 “데이터 사일로”로 간주할 수 있습니다. 샌드박스는 데이터 세트에 대한 액세스를 제어하는 데 사용됩니다.<p>샌드박스를 선택하면 왼쪽 레일에 해당 샌드박스에서 가져올 수 있는 모든 데이터 세트가 표시됩니다. |
-   | **[!UICONTROL 롤링 데이터 기간 활성화]** | 이 확인란이 선택되어 있으면 Customer Journey Analytics 데이터 보존을 연결 수준에서 개월(1개월, 3개월, 6개월 등) 단위의 롤링 기간으로 정의할 수 있습니다.<p>데이터 보존은 이벤트 데이터 세트 타임스탬프를 기반으로 하며 이벤트 데이터 세트에만 적용됩니다. 적용 가능한 타임스탬프가 없기 때문에 프로필 또는 조회 데이터 세트에 대한 롤링 데이터 기간 설정이 없습니다. 그러나 연결에 프로필 또는 조회 데이터 세트(하나 이상의 이벤트 데이터 세트 외에)가 포함된 경우 해당 데이터는 동일한 기간 동안 유지됩니다.<p> 주요 이점은 적용 가능하고 유용한 데이터에 대해서만 저장하거나 보고하고 더 이상 유용하지 않은 오래된 데이터를 삭제한다는 것입니다. 계약 한도 이하를 유지하고 초과 비용의 위험을 줄이는 데 도움이 됩니다.<p><ul><li>기본값(선택 해제)을 그대로 두면 Adobe Experience Platform 데이터 보존 설정이 보존 기간보다 우선 적용됩니다. Experience Platform에 25개월 분량의 데이터가 있는 경우 Customer Journey Analytics는 채우기를 통해 25개월 분량의 데이터를 받습니다. Platform에서 이러한 개월 중 10개월을 삭제하면 Customer Journey Analytics는 나머지 15개월을 유지합니다.</li><li>롤링 데이터 기간을 사용하는 경우, **[!UICONTROL 개월 수 선택]**&#x200B;에서 롤링 데이터 기간을 사용하는 개월 수를 지정합니다. |
+   | **[!UICONTROL 롤링 데이터 기간 활성화]** | 이 확인란이 선택되어 있으면 Customer Journey Analytics 데이터 보존을 연결 수준에서 개월(1개월, 3개월, 6개월 등) 단위의 롤링 기간으로 정의할 수 있습니다.<p>데이터 보존은 이벤트 데이터 세트 타임스탬프를 기반으로 하며 이벤트 데이터 세트에만 적용됩니다. 적용 가능한 타임스탬프가 없기 때문에 프로필 또는 조회 데이터 세트에 대한 롤링 데이터 기간 설정이 없습니다. 그러나 연결에 하나 이상의 이벤트 데이터 세트 외에 프로필 또는 조회 데이터 세트가 포함된 경우 해당 데이터는 동일한 기간 동안 유지됩니다.<p> 주요 이점은 적용 가능하고 유용한 데이터에 대해서만 저장하거나 보고하고 더 이상 유용하지 않은 오래된 데이터를 삭제한다는 것입니다. 계약 한도 이하를 유지하고 초과 비용의 위험을 줄이는 데 도움이 됩니다.<p><ul><li>기본값(선택 해제)을 그대로 두면 Adobe Experience Platform 데이터 보존 설정이 보존 기간보다 우선 적용됩니다. Experience Platform에 25개월 분량의 데이터가 있는 경우 Customer Journey Analytics는 채우기를 통해 25개월 분량의 데이터를 받습니다. Platform에서 이러한 개월 중 10개월을 삭제하면 Customer Journey Analytics는 나머지 15개월을 유지합니다.</li><li>롤링 데이터 기간을 사용하는 경우, **[!UICONTROL 개월 수 선택]**&#x200B;에서 롤링 데이터 기간을 사용하는 개월 수를 지정합니다. |
    | **[!UICONTROL 데이터 세트 추가]** | [데이터 세트를 추가](#add-datasets)하려면 ![DataAdd](/help/assets/icons/DataAdd.svg) **[!UICONTROL 데이터 세트 추가]**&#x200B;를 선택합니다. 연결에 아직 데이터 세트가 없는 경우, 데이터 세트 테이블에서 **[!UICONTROL 데이터 세트 추가]**&#x200B;를 선택할 수도 있습니다. |
 
 
@@ -330,7 +331,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->모든 데이터 세트 형식의 행에 있는 날짜 및 날짜-시간 필드의 1900년 이전 값은 행이 수집되기 전에 `null` 값으로 대체됩니다.<br/>1900년 이전의 타임스탬프 값이 있는 이벤트 또는 요약 데이터 세트의 행이 수집에서 삭제됩니다.
+>날짜 및 날짜-시간 필드에 대한 1900년 이전 값은 수집하기 전에 `null`(으)로 대체됩니다.1900년 이전의 타임스탬프가 있는 이벤트 또는 요약 데이터 집합의 <br/>행이 삭제됩니다.
 
 
 {{relational-model-based}}
@@ -689,7 +690,7 @@ ht-degree: 90%
      1. **[!UICONTROL 적용]**&#x200B;을 선택하여 선택 항목을 적용하거나 **[!UICONTROL 취소]**&#x200B;을 선택하여 선택 항목을 취소합니다.
    * 배열 또는 개체 데이터가 포함된 열의 데이터를 표시하려면 **[!UICONTROL 값]**&#x200B;을(를) 선택하십시오.
 
-   **[!UICONTROL 데이터 집합 정보]** 창에는 데이터 집합에 대한 세부 정보가 표시됩니다. **[!UICONTROL 스키마]** 또는 **[!UICONTROL 데이터 세트]**&#x200B;의 값을 선택하여 새 브라우저 탭에서 Experience Platform의 관련 인터페이스를 엽니다.
+   **[!UICONTROL 데이터 집합 정보]** 창에는 데이터 집합에 대한 세부 정보가 표시됩니다. **[!UICONTROL 스키마]** 또는 **[!UICONTROL 데이터 집합]** 값을 선택하여 새 탭에서 Experience Platform의 인터페이스를 엽니다.
 
    * 연결에서 데이터 집합을 제거하려면 ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**&#x200B;을(를) 선택하십시오.
    * 뒤로 돌아가려면 **[!UICONTROL 뒤로]**&#x200B;를 선택하세요.
@@ -720,7 +721,7 @@ ht-degree: 90%
 
 ### 데이터 세트 설정
 
-데이터 세트를 추가하거나 기존 데이터 세트를 편집할 때 각 데이터 세트에 대한 데이터 세트 설정을 구성합니다. 사용 가능한 설정은 [데이터 세트 유형](#dataset-types)에 따라 다르며, 일부 데이터 세트 유형의 경우 연결 유형(개인 기반 또는 [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} 계정 기반)에 따라 다릅니다.
+데이터 세트를 추가하거나 기존 데이터 세트를 편집할 때 각 데이터 세트에 대한 데이터 세트 설정을 구성합니다. 사용 가능한 설정은 [데이터 세트 유형](#dataset-types) 및 연결 유형(개인 기반 또는 [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} 계정 기반)에 따라 다릅니다.
 
 모든 데이터 세트 및 데이터 세트 유형에는 새 데이터를 가져오고 다시 채우기를 요청할지 여부와 같은 [일반 설정 및 세부 정보](#general-dataset-settings-and-details)가 있습니다.
 
@@ -733,12 +734,12 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="행 필터링 활성화"
->abstract="행 필터는 어떤 이벤트가 Customer Journey Analytics로 수집되는지를 결정합니다. 포함 규칙과 일치하는 이벤트만 수집됩니다. 다른 모든 이벤트는 영구적으로 제외되며 Customer Journey Analytics에서 보고, 세분화, 분석에 사용할 수 없습니다.<ul><li>최대 10개의 필터를 만들 수 있습니다.</li><li> 필터 변경 사항은 변경 작업이 완료된 이후 수집된 새 데이터에만 적용되며 이전에 수집된 데이터에 소급하여 영향을 미치거나 내역 채우기를 트리거하지 않습니다.</li></ul>"
+>abstract="행 필터는 어떤 이벤트가 Customer Journey Analytics로 수집되는지를 결정합니다. 포함 규칙과 일치하는 이벤트만 수집됩니다. 다른 모든 이벤트는 영구적으로 제외되며 Customer Journey Analytics에서 보고, 세그먼테이션 또는 분석에 사용할 수 없습니다.<ul><li>최대 10개의 필터를 만들 수 있습니다.</li><li> 필터 변경 사항은 변경 작업이 완료된 이후 수집된 새 데이터에만 적용되며 이전에 수집된 데이터에 소급하여 영향을 미치거나 내역 채우기를 트리거하지 않습니다.</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="필드"
->abstract="이벤트 데이터 세트에서 조건에 사용할 필드를 선택합니다. 모든 유형의 필드를 사용할 수 있습니다."
+>abstract="조건에 사용할 데이터 세트에서 필드를 선택합니다. 모든 유형의 필드를 사용할 수 있습니다."
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -763,6 +764,7 @@ ht-degree: 90%
 | **[!UICONTROL 개인 ID]** | 사용 가능한 ID의 드롭다운 메뉴에서 개인 ID를 선택합니다. 해당 ID는 Experience Platform의 데이터 세트 스키마에 정의되어 있습니다. ID 맵을 개인 ID로 사용하는 방법에 대한 자세한 내용은 [ID 맵을 개인 ID로 사용](#use-identity-map-as-a-person-id)을 참조하십시오.<p>선택할 개인 ID가 없는 경우, 스키마에 정의된 개인 ID가 없음을 의미합니다. 자세한 내용은 [UI에서 ID 필드 정의](https://experienceleague.adobe.com/ko/docs/experience-platform/xdm/ui/fields/identity)를 참조하십시오. <p>선택한 개인 ID의 값은 대소문자를 구분하는 것으로 간주됩니다. 예를 들어 `abc123` 및 `ABC123`은 서로 다른 두 값입니다.<p>레코드에 이벤트 데이터 세트의 개인 ID로 선택한 ID에 대한 값이 없는 경우 레코드를 건너뜁니다. |
 | **[!UICONTROL ID 결합 활성화]** | 이 이벤트 데이터 세트에 대해 [ID 결합을 활성화](/help/stitching/overview.md)하려면 선택합니다. |
 | **[!UICONTROL 타임스탬프]** | 이 설정은 Experience Platform의 이벤트 기반 스키마에서 기본 타임스탬프 필드로 자동 설정됩니다. |
+| **[!UICONTROL 행 필터링 사용]** | [행 필터링을 사용하도록 설정](#enable-row-filtering)을 선택합니다. |
 | **[!UICONTROL 데이터 소스 유형]** | 데이터 소스 유형을 선택합니다. 데이터 소스 유형에는 다음이 포함됩니다. <ul><li>[!UICONTROL 웹 데이터]</li><li>[!UICONTROL 모바일 앱 데이터]</li><li>[!UICONTROL POS 데이터]</li><li>[!UICONTROL CRM 데이터]</li><li>[!UICONTROL 설문 조사 데이터]</li><li>[!UICONTROL 콜 센터 데이터]</li><li>[!UICONTROL 제품 데이터]</li><li> [!UICONTROL 계정 데이터]</li><li> [!UICONTROL 트랜잭션 데이터]</li><li>[!UICONTROL 고객 피드백 데이터]</li><li> [!UICONTROL 기타]</li></ul>이 필드는 사용 중인 데이터 소스 유형을 파악하는 데 사용됩니다. |
 | **[!UICONTROL 데이터 소스 설명]** | 데이터 소스 유형으로 기타를 선택했을 때 데이터 소스에 대한 설명입니다. |
 
@@ -785,10 +787,51 @@ ht-degree: 90%
 | **[!UICONTROL 타임스탬프]** | 이 설정은 Experience Platform의 이벤트 기반 스키마에서 기본 타임스탬프 필드로 자동 설정됩니다. |
 | **[!UICONTROL 데이터 소스 유형]** | 데이터 소스 유형을 선택합니다. 데이터 소스 유형에는 다음이 포함됩니다. <ul><li>[!UICONTROL 웹 데이터]</li><li>[!UICONTROL 모바일 앱 데이터]</li><li>[!UICONTROL POS 데이터]</li><li>[!UICONTROL CRM 데이터]</li><li>[!UICONTROL 설문 조사 데이터]</li><li>[!UICONTROL 콜 센터 데이터]</li><li>[!UICONTROL 제품 데이터]</li><li> [!UICONTROL 계정 데이터]</li><li> [!UICONTROL 트랜잭션 데이터]</li><li>[!UICONTROL 고객 피드백 데이터]</li><li> [!UICONTROL 기타]</li></ul>이 필드는 사용 중인 데이터 소스 유형을 파악하는 데 사용됩니다. |
 | **[!UICONTROL 데이터 소스 설명]** | 데이터 소스 유형으로 기타를 선택했을 때 데이터 소스에 대한 설명입니다. |
+| **[!UICONTROL 행 필터링 사용]** | [행 필터링을 사용하도록 설정](#enable-row-filtering)을 선택합니다. |
+
+
+##### 행 필터링 활성화
+
+Customer Journey Analytics에 수집되는 이벤트를 확인하려면 행 필터링을 활성화합니다. 조건과 일치하는 이벤트만 수집됩니다. 다른 모든 이벤트는 영구적으로 제외되며 Customer Journey Analytics에서 보고, 세그먼테이션 또는 분석에 사용할 수 없습니다.
+
+* 최대 10개의 조건을 만들 수 있습니다.
+* 행 필터링의 조건 변경은 변경 후에 수집된 새 데이터에만 적용되며 이전에 수집된 데이터에는 소급하여 영향을 미치거나 내역 채우기를 트리거하지 않습니다.
+
+>[!CAUTION]
+>
+>행 필터링을 신중하게 사용하십시오. 수집 중에 제외된 행은 필터를 제거하여 복구할 수 없습니다. 제외된 내역 데이터를 복구하려면 전체 채우기가 필요합니다.
+>
+
+연결을 저장하면 모든 이벤트 데이터 세트에 대해 활성화된 행 필터링이 해당 시점부터 수집되는 새 행에 적용됩니다. Customer Journey Analytics에 이미 수집된 현재 행은 업데이트되지 않습니다.
+
+기존 수집된 내역 데이터는 자동으로 재처리되지 않습니다. 행 필터링 조건을 이전 데이터에 적용해야 하는 경우 데이터 세트 채우기가 필요합니다. 현재 과거 채우기에는 엔지니어링의 지원이 필요하며 고객은 과거 채우기를 직접 시작할 수 없습니다.
+
+
+![행 필터링 사용](./assets/enable-row-filtering.png)
+조건을 추가하려면:
+
+1. ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 조건 추가]**&#x200B;를 선택합니다.
+1. 조건에 대한 세부 정보를 제공합니다.
+   1. 이벤트 데이터에서 필드를 선택하려면 **[!UICONTROL 필드]** 드롭다운 메뉴를 사용하십시오. 이벤트 데이터 세트와 연결된 스키마에 정의된 모든 필드를 선택할 수 있습니다.
+   1. 연산자를 선택하려면 **[!UICONTROL 연산자]** 드롭다운 메뉴를 사용하십시오. 다음 중 하나를 선택할 수 있습니다.
+      * **[!UICONTROL 같음]**. 선택한 필드가 지정된 값과 같은 행을 포함합니다.
+      * **[!UICONTROL 다음 중 1개 이상의 항목과 같음]**. 선택한 필드가 지정된 값 중 하나와 같은 행을 포함합니다.
+      * **[!UICONTROL 같지 않음]**. 선택한 필드가 지정된 값과 같지 않은 행을 포함합니다.
+      * **[!UICONTROL 다음 중 같은 항목 없음]**. 선택한 필드가 지정된 값과 같지 않은 행을 포함합니다.
+   1. 값을 하나 이상 입력합니다. 정확한 문자열 값이 사용됩니다. 쉼표(`,`)를 사용하여 값을 구분하십시오. 쉼표로 구분된 각 값은 고유 값으로 간주되며 조건에 포함됩니다. 녹색 ![확인 표시](/help/assets/icons/Checkmark.svg)는 올바른 입력을 나타냅니다.
+
+조건을 삭제하려면 다음을 수행합니다.
+
+* 조건 내에서 ![CrossSize300](/help/assets/icons/CrossSize300.svg)을(를) 선택하십시오.
+
+조건을 결합하려면 다음을 수행합니다.
+
+* 각 추가 조건은 연산자 **[!UICONTROL <span style="color: white; background-color: #1473e6;">및</span>]** 또는 **[!UICONTROL <span style="color: white; background-color: #d83790;">또는</span>]**&#x200B;을(를) 사용하여 이전 조건에 결합됩니다. 값 간을 전환할 연산자를 선택합니다.
 
 #### 프로필 데이터 세트
 
 프로필 데이터 세트에 대한 특정 설정은 연결 유형에 따라 다릅니다.
+
 
 ##### 개인 기반 연결
 
@@ -868,7 +911,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->구성 및 선택할 수는 있지만, 성능상의 이유로 시계열(이벤트, 요약) 데이터에 임시 데이터 세트를 사용하지 말아야 합니다. 관계형 또는 일반 XDM 기반 데이터 세트는 애드 혹 데이터 세트보다 시계열 데이터에 훨씬 적합합니다.
+>구성 및 선택할 수는 있지만, 성능상의 이유로 시계열(이벤트, 요약) 데이터에 임시 데이터 세트를 사용하지 마십시오. 관계형 또는 일반 XDM 기반 데이터 세트는 애드 혹 데이터 세트보다 시계열 데이터에 훨씬 적합합니다.
 
 애드 혹 데이터 세트에 대한 특정 설정은 다음과 같습니다.
 
@@ -904,7 +947,7 @@ ht-degree: 90%
 
 #### 일반 데이터 세트 설정 및 세부 정보
 
-각 데이터 세트 유형에는 다음과 같은 공통 설정이 있습니다.
+각(유형) 데이터 세트에는 다음과 같은 공통 설정이 있습니다.
 
 {{common-dataset-settings}}
 
@@ -959,7 +1002,7 @@ ht-degree: 90%
 
 ## 숫자 필드를 조회 키 및 조회 값으로 사용 {#numeric}
 
-이 조회 기능은 비용 또는 이윤과 같은 숫자 필드를 문자열 기반 키 필드에 추가할 때 유용합니다. 숫자 값을 키 또는 값으로 조회에 포함할 수 있습니다. 조회 스키마에는 예를 들어 제품 이름, COGS, 캠페인 마케팅 비용 또는 이윤에 연결된 숫자 값이 있을 수 있습니다. 다음은 Adobe Experience Platform의 조회 스키마 예제입니다.
+이 조회 기능은 비용 또는 이윤과 같은 숫자 필드를 문자열 기반 키 필드에 추가할 때 유용합니다. 숫자 값을 키 또는 값으로 조회에 포함할 수 있습니다. 조회 스키마에서는 제품 이름, COGS, 마케팅 비용 또는 이윤에 숫자 값이 연결되어 있을 수 있습니다. 다음은 Adobe Experience Platform의 조회 스키마 예제입니다.
 
 ![조회 스키마](assets/schema.png)
 
@@ -1003,7 +1046,7 @@ ID 맵을 선택하면 두 가지 추가 구성 옵션이 제공됩니다.
 
 1. [Adobe Experience Platform 쿼리 서비스](https://experienceleague.adobe.com/ko/docs/experience-platform/query/home)로 이동하여 쿼리를 만듭니다.
 
-   이 쿼리의 형태는 다음과 같습니다.
+   쿼리는 다음과 같습니다.
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;
