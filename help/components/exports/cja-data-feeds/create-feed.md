@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 14%
@@ -80,7 +80,7 @@ ht-degree: 14%
 
 1. 인터페이스 오른쪽 상단에 있는 앱 전환기 ![App](/help/assets/icons/Apps.svg)에서 [!UICONTROL **Customer Journey Analytics**]&#x200B;를 선택합니다.
 
-1. 위쪽 탐색 모음에서 [!UICONTROL **구성 요소**] > [!UICONTROL **내보내기**] (으)로 이동합니다.
+1. 위쪽 탐색 모음에서 [!UICONTROL **구성 요소**] > [!UICONTROL **내보내기**](으)로 이동합니다.
 
 1. [!UICONTROL **데이터 피드**] 탭을 선택합니다.
 
@@ -353,8 +353,8 @@ ht-degree: 14%
 | 연결의 데이터 세트 | 기본 처리 지연 |
 |---|---|
 | 하나 이상의 Analytics 소스 커넥터 데이터 세트 및 하나 이상의 결합된 데이터 세트 | 8시간 |
-| 하나 이상의 Analytics 소스 커넥터 데이터 세트 및 결합된 데이터 세트 없음 | 4시간 |
 | 하나 이상의 결합된 데이터 세트이고 Analytics 소스 커넥터 데이터 세트가 없음 | 6시간 |
+| 하나 이상의 Analytics 소스 커넥터 데이터 세트 및 결합된 데이터 세트 없음 | 4시간 |
 | 결합된 데이터 세트 및 Analytics 소스 커넥터 데이터 세트 없음 | 2시간 |
 
 최소 2시간까지 더 짧은 지연을 선택할 수 있지만, 일부 데이터가 데이터 피드에 포함되지 않을 수 있으므로 경고가 표시됩니다.
