@@ -45,7 +45,7 @@ ht-degree: 14%
 
 데이터 피드를 만들기 전에 데이터 피드에 대해 기본적으로 이해하고 모든 전제 조건을 충족하는지 확인하는 것이 중요합니다. 자세한 내용은 [데이터 피드 개요](data-feed-overview.md)를 참조하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510457/?captions=kor&quality=12&learn=on)
 
 ## 데이터 피드 만들기 및 구성 {#create-and-configure-data-feed}
 
