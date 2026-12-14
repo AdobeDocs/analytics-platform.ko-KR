@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '3202'
+source-wordcount: '3201'
 ht-degree: 0%
 ---
 
@@ -244,7 +244,7 @@ Analysis Workspace에서 다음 차원은 표준 XDM 필드에서 각각 제공�
 
 >[!NOTE]
 >
->최신 브라우저는 사용자 에이전트 문자열의 세부 정보를 줄였기 때문에 완전하고 정확한 값은 웹 SDK 구성에서 [사용자 에이전트 클라이언트 힌트](https://experienceleague.adobe.com/ko/docs/experience-platform/collection/use-cases/client-hints)를 수집하는 것에 따라 달라집니다.
+>최신 브라우저는 사용자 에이전트 문자열의 세부 정보를 줄였기 때문에 완전하고 정확한 값은 웹 SDK 구성에서 [사용자 에이전트 클라이언트 힌트](https://experienceleague.adobe.com/en/docs/experience-platform/collection/use-cases/client-hints)를 수집하는 것에 따라 달라집니다.
 
 +++
 
@@ -404,7 +404,7 @@ Analysis Workspace:
 
 GA4의 **바운스 비율**&#x200B;은(는) 연결되지 않은 세션의 백분율입니다(10초 미만, 키 이벤트 없음, 2페이지 보기 미만). 이는 참여율의 역입니다.
 
-Customer Journey Analytics의 **[!UICONTROL 바운스 비율]** 지표는 기본적으로 다른 정의를 사용하며 데이터 보기별로 구성할 수 있습니다. 이러한 차이는 다른 행동을 측정하는 물질적으로 다른 숫자를 생성합니다.
+Customer Journey Analytics은 기본 **[!UICONTROL 바운스 비율]** 지표를 제공하지 않습니다. 데이터 보기당 바운스 비율 지표의 정의를 구성할 수 있습니다.
 
 Customer Journey Analytics에서 GA4의 바운스 비율을 근사화하려면 참여 비율 지표를 빌드하고 `1 - Engagement Rate`(으)로 정의된 두 번째 계산된 지표로 반전합니다. 단계별 빌드는 [참여 세션](compare-data.md#engagement-rate)을(를) 참조하십시오.
 
