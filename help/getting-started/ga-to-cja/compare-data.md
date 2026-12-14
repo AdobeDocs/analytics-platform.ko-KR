@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Customer Journey Analytics에는 내장된 참여 세션 지표나 차원이 없
 
 ### 바운스 비율
 
-GA4에서 바운스는 참여 세션의 역이므로 GA4의 바운스 비율은 `1 - Engagement Rate`과(와) 같습니다. 해당 공식을 사용하여 Customer Journey Analytics에서 두 번째 계산된 지표로 빌드합니다.
-
-Customer Journey Analytics은 기본 제공 **[!UICONTROL 바운스 비율]** 지표도 제공하지만 기본 정의는 다릅니다. 단일 이벤트만 기록된 세션을 계산하며, 이는 많은 사이트에 대한 GA4의 정의와 반대 방향입니다. GA4의 바운스 비율을 `1 - Engagement Rate` 계산이 아닌 기본 [!UICONTROL 바운스 비율] 지표와 비교하면 숫자가 크게 달라집니다.
+GA4에서 바운스는 참여 세션의 역이므로 GA4의 바운스 비율은 `1 - Engagement Rate`과(와) 같습니다. Customer Journey Analytics은 기본 **[!UICONTROL 바운스 비율]** 지표를 제공하지 않습니다. GA4의 정의와 유사한 데이터 보기 당 바운스 비율 지표의 정의를 구성할 수 있습니다.
 
 >[!TIP]
 >
