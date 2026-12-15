@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # 연결 만들기 또는 편집 {#create-or-edit-a-connection}
 
@@ -252,7 +252,7 @@ ht-degree: 86%
    | **[!UICONTROL 연결 이름]** | 연결의 고유 이름을 입력합니다. |
    | **[!UICONTROL 연결 설명]** | 이 연결의 목적에 대해 설명합니다. |
    | **[!UICONTROL 태그]** | 태그를 지정하여 연결에 태그를 추가하면 해당 태그를 사용하여 이후 단계에서 연결을 검색할 수 있습니다. |
-   | **[!UICONTROL 롤링 데이터 기간 활성화]** | 이 확인란이 선택되어 있으면 Customer Journey Analytics 데이터 보존을 연결 수준에서 개월(1개월, 3개월, 6개월 등) 단위의 롤링 기간으로 정의할 수 있습니다.<p>데이터 보존은 이벤트 데이터 세트 타임스탬프를 기반으로 하며 이벤트 데이터 세트에만 적용됩니다. 적용 가능한 타임스탬프가 없기 때문에 프로필 또는 조회 데이터 세트에 대한 롤링 데이터 기간 설정이 없습니다. 그러나 연결에 하나 이상의 이벤트 데이터 세트 외에 프로필 또는 조회 데이터 세트가 포함된 경우 해당 데이터는 동일한 기간 동안 유지됩니다.<p> 주요 이점은 적용 가능하고 유용한 데이터에 대해서만 저장하거나 보고하고 더 이상 유용하지 않은 오래된 데이터를 삭제한다는 것입니다. 계약 한도 이하를 유지하고 초과 비용의 위험을 줄이는 데 도움이 됩니다.<p><ul><li>기본값(선택 해제)을 그대로 두면 Adobe Experience Platform 데이터 보존 설정이 보존 기간보다 우선 적용됩니다. Experience Platform에 25개월 분량의 데이터가 있는 경우 Customer Journey Analytics는 채우기를 통해 25개월 분량의 데이터를 받습니다. Experience Platform에서 이러한 개월 중 10개월을 삭제하면 Customer Journey Analytics는 나머지 15개월을 유지합니다.</li><li>롤링 데이터 기간을 사용하는 경우, **[!UICONTROL 개월 수 선택]**&#x200B;에서 롤링 데이터 기간을 사용하는 개월 수를 지정합니다. |
+   | **[!UICONTROL 롤링 데이터 기간 활성화]** | 이 확인란이 선택되어 있으면 Customer Journey Analytics 데이터 보존을 연결 수준에서 개월(1개월, 3개월, 6개월 등) 단위의 롤링 기간으로 정의할 수 있습니다.<p>데이터 보존은 이벤트 데이터 세트 타임스탬프를 기반으로 하며 이벤트 데이터 세트에만 적용됩니다. 적용 가능한 타임스탬프가 없기 때문에 프로필 또는 조회 데이터 세트에 대한 롤링 데이터 기간 설정이 없습니다. 그러나 연결에 프로필 또는 조회 데이터 세트(하나 이상의 이벤트 데이터 세트 외에)가 포함된 경우 해당 데이터는 동일한 기간 동안 유지됩니다.<p> 주요 이점은 적용 가능하고 유용한 데이터에 대해서만 저장하거나 보고하고 더 이상 유용하지 않은 오래된 데이터를 삭제한다는 것입니다. 계약 한도 이하를 유지하고 초과 비용의 위험을 줄이는 데 도움이 됩니다.<p><ul><li>기본값(선택 해제)을 그대로 두면 Adobe Experience Platform 데이터 보존 설정이 보존 기간보다 우선 적용됩니다. Experience Platform에 25개월 분량의 데이터가 있는 경우 Customer Journey Analytics는 채우기를 통해 25개월 분량의 데이터를 받습니다. Experience Platform에서 이러한 개월 중 10개월을 삭제하면 Customer Journey Analytics는 나머지 15개월을 유지합니다.</li><li>롤링 데이터 기간을 사용하는 경우, **[!UICONTROL 개월 수 선택]**&#x200B;에서 롤링 데이터 기간을 사용하는 개월 수를 지정합니다. |
    | **[!UICONTROL 샌드박스]** | 연결을 만들 데이터 세트가 포함된 Experience Platform의 샌드박스를 선택합니다.<p>Adobe Experience Platform은 디지털 경험 애플리케이션을 개발하고 발전시키는 데 도움이 되는 단일 Platform 인스턴스를 별도의 가상 환경으로 분할하는 [샌드박스](https://experienceleague.adobe.com/ko/docs/experience-platform/sandbox/home)를 제공합니다. 샌드박스를 데이터 세트가 포함된 “데이터 사일로”로 간주할 수 있습니다. 샌드박스는 데이터 세트에 대한 액세스를 제어하는 데 사용됩니다.<p>샌드박스를 선택하면 왼쪽 레일에 해당 샌드박스에서 가져올 수 있는 모든 데이터 세트가 표시됩니다. |
    | **[!UICONTROL 데이터 세트 추가]** | 데이터 세트를 추가하려면 ![데이터 추가](/help/assets/icons/DataAdd.svg) **[!UICONTROL 데이터 세트 추가]**&#x200B;를 선택합니다. 연결에 아직 데이터 세트가 없는 경우, 데이터 세트 테이블에서 **[!UICONTROL 데이터 세트 추가]**&#x200B;를 선택할 수도 있습니다. |
 
@@ -728,27 +728,6 @@ ht-degree: 86%
 
 #### 이벤트 데이터 세트 {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="행 필터링 활성화"
->abstract="행 필터는 어떤 이벤트가 Customer Journey Analytics로 수집되는지를 결정합니다. 포함 규칙과 일치하는 이벤트만 수집됩니다. 다른 모든 이벤트는 영구적으로 제외되며 Customer Journey Analytics에서 보고, 세그먼테이션 또는 분석에 사용할 수 없습니다.<ul><li>최대 10개의 필터를 만들 수 있습니다.</li><li> 필터 변경 사항은 변경 작업이 완료된 이후 수집된 새 데이터에만 적용되며 이전에 수집된 데이터에 소급하여 영향을 미치거나 내역 채우기를 트리거하지 않습니다.</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="필드"
->abstract="조건에 사용할 데이터 세트에서 필드를 선택합니다. 모든 유형의 필드를 사용할 수 있습니다."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="조건"
->abstract="연산자를 선택합니다. 이 연산자는 선택한 필드를 값과 비교하여 해당 필드의 유효성을 검사하는 데 사용됩니다."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="값"
->abstract="값을 하나 이상 입력합니다. 정확한 문자열 값이 사용됩니다. 값을 구분하려면 쉼표를 사용하십시오. 쉼표로 구분된 각 값은 고유 값으로 간주되며 조건에 포함됩니다."
 
 이벤트 데이터 세트에 대한 특정 설정은 연결 유형에 따라 다릅니다.
 
@@ -791,43 +770,67 @@ ht-degree: 86%
 
 ##### 행 필터링 활성화
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="행 필터링 활성화"
+>abstract="행 필터는 어떤 이벤트가 Customer Journey Analytics로 수집되는지를 결정합니다. 일치하는 이벤트만 수집됩니다. 다른 모든 이벤트는 영구적으로 제외되며 보고, 세그먼테이션 또는 분석에 사용할 수 없습니다.<ul><li>최대 10개의 필터를 만들 수 있습니다.</li><li> 조건 변경은 새 데이터에만 적용되며 이전에 수집된 데이터에 소급하여 영향을 미치거나 내역 채우기를 트리거하지 않습니다.</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="필드"
+>abstract="조건에 사용할 데이터 세트에서 필드를 선택합니다. 모든 유형의 필드를 사용할 수 있습니다."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="조건"
+>abstract="연산자를 선택합니다. 이 연산자는 선택한 필드를 값과 비교하여 해당 필드의 유효성을 검사하는 데 사용됩니다."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="값"
+>abstract="값을 하나 이상 입력합니다. 정확한 문자열 값이 사용됩니다. 값을 구분하려면 쉼표를 사용하십시오. 쉼표로 구분된 각 값은 고유 값으로 간주되며 조건에 포함됩니다."
+
+행 필터링은 이벤트 데이터 세트에서 수집되는 데이터의 양을 제한하여 보고 및 분석을 위해 Customer Journey Analytics 이벤트 컨테이너에서 사용할 수 있는 데이터를 제한합니다. 이벤트 데이터 세트의 특정 데이터를 Customer Journey Analytics에서 사용할 수 없게 하려면 행 필터링을 고려하십시오.
+
 {{release-limited-testing-section}}
 
 Customer Journey Analytics에 수집되는 이벤트를 확인하려면 행 필터링을 활성화합니다. 조건과 일치하는 이벤트만 수집됩니다. 다른 모든 이벤트는 영구적으로 제외되며 Customer Journey Analytics에서 보고, 세그먼테이션 또는 분석에 사용할 수 없습니다.
 
 * 최대 10개의 조건을 만들 수 있습니다.
-* 행 필터링의 조건 변경은 변경 후에 수집된 새 데이터에만 적용되며 이전에 수집된 데이터에는 소급하여 영향을 미치거나 내역 채우기를 트리거하지 않습니다.
+* 행 필터링의 조건에 대한 변경 사항은 변경 후 수집된 새 데이터에만 적용되며 이전 데이터에는 영향을 주지 않거나 내역 채우기를 트리거하지 않습니다.
 
 >[!CAUTION]
 >
 >행 필터링을 신중하게 사용하십시오. 수집 중에 제외된 행은 필터를 제거하여 복구할 수 없습니다. 제외된 내역 데이터를 복구하려면 전체 채우기가 필요합니다.
 >
 
+행 필터링을 사용하려면 **[!UICONTROL 행 필터링 사용]**&#x200B;을 선택하세요. 그런 다음 조건을 추가, 수정, 결합 및 삭제할 수 있습니다.
+
+![행 필터링 사용](./assets/enable-row-filtering.png)
+
+* 조건을 추가하려면:
+
+  1. ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 조건 추가]**&#x200B;를 선택합니다.
+  1. 조건에 대한 세부 정보를 제공합니다.
+     1. 이벤트 데이터에서 필드를 선택하려면 **[!UICONTROL 필드]** 드롭다운 메뉴를 사용하십시오. 이벤트 데이터 세트와 연결된 스키마에 정의된 모든 필드를 선택할 수 있습니다.
+     1. 연산자를 선택하려면 **[!UICONTROL 연산자]** 드롭다운 메뉴를 사용하십시오. 다음 중 하나를 선택할 수 있습니다.
+        * **[!UICONTROL 같음]**. 선택한 필드가 지정된 값과 같은 행을 포함합니다.
+        * **[!UICONTROL 다음 중 1개 이상의 항목과 같음]**. 선택한 필드가 지정된 값 중 하나와 같은 행을 포함합니다.
+        * **[!UICONTROL 같지 않음]**. 선택한 필드가 지정된 값과 같지 않은 행을 포함합니다.
+        * **[!UICONTROL 다음 중 같은 항목 없음]**. 선택한 필드가 지정된 값과 같지 않은 행을 포함합니다.
+     1. 값을 하나 이상 입력합니다. 정확한 문자열 값이 사용됩니다. 쉼표(`,`)를 사용하여 값을 구분하십시오. 쉼표로 구분된 각 값은 고유 값으로 간주되며 조건에 포함됩니다. 녹색 ![확인 표시](/help/assets/icons/Checkmark.svg)는 올바른 입력을 나타냅니다.
+
+* 조건을 삭제하려면 다음을 수행합니다.
+
+  * 조건 내에서 ![CrossSize300](/help/assets/icons/CrossSize300.svg)을(를) 선택하십시오.
+
+* 조건을 결합하려면 다음을 수행합니다.
+
+  * 각 추가 조건은 연산자 **[!UICONTROL AND]** 또는 **[!UICONTROL OR]**&#x200B;을(를) 사용하여 이전 조건에 연결됩니다. 값 간을 전환할 연산자를 선택합니다.
+
 연결을 저장하면 모든 이벤트 데이터 세트에 대해 활성화된 행 필터링이 해당 시점부터 수집되는 새 행에 적용됩니다. Customer Journey Analytics에 이미 수집된 현재 행은 업데이트되지 않습니다.
 
 기존 수집된 내역 데이터는 자동으로 재처리되지 않습니다. 행 필터링 조건을 이전 데이터에 적용해야 하는 경우 데이터 세트 채우기가 필요합니다. 현재 과거 채우기에는 엔지니어링의 지원이 필요하며 고객은 과거 채우기를 직접 시작할 수 없습니다.
-
-
-![행 필터링 사용](./assets/enable-row-filtering.png)
-조건을 추가하려면:
-
-1. ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 조건 추가]**&#x200B;를 선택합니다.
-1. 조건에 대한 세부 정보를 제공합니다.
-   1. 이벤트 데이터에서 필드를 선택하려면 **[!UICONTROL 필드]** 드롭다운 메뉴를 사용하십시오. 이벤트 데이터 세트와 연결된 스키마에 정의된 모든 필드를 선택할 수 있습니다.
-   1. 연산자를 선택하려면 **[!UICONTROL 연산자]** 드롭다운 메뉴를 사용하십시오. 다음 중 하나를 선택할 수 있습니다.
-      * **[!UICONTROL 같음]**. 선택한 필드가 지정된 값과 같은 행을 포함합니다.
-      * **[!UICONTROL 다음 중 1개 이상의 항목과 같음]**. 선택한 필드가 지정된 값 중 하나와 같은 행을 포함합니다.
-      * **[!UICONTROL 같지 않음]**. 선택한 필드가 지정된 값과 같지 않은 행을 포함합니다.
-      * **[!UICONTROL 다음 중 같은 항목 없음]**. 선택한 필드가 지정된 값과 같지 않은 행을 포함합니다.
-   1. 값을 하나 이상 입력합니다. 정확한 문자열 값이 사용됩니다. 쉼표(`,`)를 사용하여 값을 구분하십시오. 쉼표로 구분된 각 값은 고유 값으로 간주되며 조건에 포함됩니다. 녹색 ![확인 표시](/help/assets/icons/Checkmark.svg)는 올바른 입력을 나타냅니다.
-
-조건을 삭제하려면 다음을 수행합니다.
-
-* 조건 내에서 ![CrossSize300](/help/assets/icons/CrossSize300.svg)을(를) 선택하십시오.
-
-조건을 결합하려면 다음을 수행합니다.
-
-* 각 추가 조건은 연산자 **[!UICONTROL AND]** 또는 **[!UICONTROL OR]**&#x200B;을(를) 사용하여 이전 조건에 연결됩니다. 값 간을 전환할 연산자를 선택합니다.
 
 #### 프로필 데이터 세트
 
@@ -998,7 +1001,7 @@ Customer Journey Analytics에 수집되는 이벤트를 확인하려면 행 필�
 
 ![연결 맵](assets/connectionmap.png)
 
-이 맵을 사용하면 연결을 정의한 방법을 더 잘 이해할 수 있습니다. 컨테이너와 식별자를 사용하여 이벤트, 프로필, 조회 및 요약 데이터 세트 간의 관계를 설정하는 방법입니다.
+이 맵은 연결을 정의한 방법을 이해하는 데 도움이 됩니다. 컨테이너와 식별자를 사용하여 이벤트, 프로필, 조회 및 요약 데이터 세트 간의 관계를 설정하는 방법입니다.
 
 
 ## 숫자 필드를 조회 키 및 조회 값으로 사용 {#numeric}
