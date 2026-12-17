@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 87%
+source-wordcount: '7300'
+ht-degree: 84%
 ---
 # 연결 관리 {#manage-connections}
 
@@ -469,22 +470,22 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="핵심 사업자 프로필 보고 가능 행"
 >abstract="현재 월을 기준으로 지난 13개월 동안 사용 가능한 비즈니스 프로필 보고 가능 행의 총 수와 전월 대비 백분율 변화입니다.  예: 2024년 2월 1일의 수는 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다."
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="과거 비즈니스 프로필 보고 가능 행"
 >abstract="현재 월을 기준으로 지난 13개월 동안 사용 가능한 비즈니스 프로필 보고 가능 행의 총 수와 전월 대비 백분율 변화입니다. 예: 2024년 2월 1일의 수는 2023년 1월 이전 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="핵심 비즈니스 프로필 보고 가능 행"
 >abstract="핵심 비즈니스 프로필 보고 가능 행은 집계된 합계가 아닌 스냅샷 값입니다. 이러한 값은 선택한 날짜 범위의 마지막 달을 기준으로 동적으로 업데이트됩니다. 값은 선택된 달의 스냅샷을 반영합니다."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="과거 비즈니스 프로필 보고 가능 행"
 >abstract="과거 비즈니스 프로필 보고 가능 행은 집계된 합계가 아닌 스냅샷 값입니다. 이러한 값은 선택한 날짜 범위의 마지막 달을 기준으로 동적으로 업데이트됩니다. 값은 선택된 달의 스냅샷을 반영합니다."
 
@@ -512,26 +513,25 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 권한이 부여된 각 모듈에 대해 사용 세부 정보와 함께 축소 가능한 섹션을 사용할 수 있습니다.
 
-### CJA 사용량
+### Customer Journey Analytics 사용량
 
-**[!UICONTROL CJA 사용]** 인터페이스는 다음 지표를 사용합니다.
+
+**[!UICONTROL Customer Journey Analytics 사용]** 인터페이스는 다음 지표를 사용합니다.
 
 | 지표 이름 | 설명 |
 |---|---|
-| **내역 보고 가능 행** | 13개월 이상 기간에 대한 행의 수. |
-| **핵심 보고 가능 행** | 지난 13개월 동안의 행 수. |
+| **핵심 데이터 보고 가능 행** | 지난 13개월 동안의 행 수. |
+| **확장된 데이터 용량 행** | 13개월보다 오래된 기간 동안 사용할 수 있는 행 수입니다. |
+| **수집된 행** | 특정 기간 동안 수집되는 행 수입니다. |
 | **핵심 데이터 볼륨** | 디스크에 저장된 총 데이터 양입니다. |
 | **평균 행 크기** | 수집 및 저장되는 각 데이터 행에 사용된 평균 스토리지 양입니다. |
-| **수집된 행** | 특정 기간 동안 수집된 행의 수. |
-| **보고 가능한 행** | 특정 기간 동안 연결의 일부인 데이터 행의 수. |
-| **누적 행** | 특정 월까지 수집된 행의 수. |
 
 >[!NOTE]
 >
 >데이터는 2024년 7월부터 핵심, 과거 및 전체 기록에 대해 수집됩니다. 계정 관리자에게 이전 내역 데이터를 문의하십시오.
 >
 
-**[!UICONTROL CJA 사용]** 인터페이스는 두 개의 패널로 구성됩니다.
+**[!UICONTROL Customer Journey Analytics 사용]** 인터페이스는 두 개의 패널로 구성됩니다.
 
 * 다음을 표시하는 **[!UICONTROL 주요 사용 지표]** 패널:
 
@@ -608,8 +608,8 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
   * 다음에 대한 이전 달의 총 및 백분위 변경 사항을 표시하는 두 가지 요약 시각화:
 
-    * **[!UICONTROL 핵심 분석 보고 가능한 행]**. 현재 월을 기준으로 지난 13개월 동안 사용 가능한 Content Analytics 관련 행의 총 수와 전월 대비 백분율 변화입니다.  예: 2024년 2월 1일의 수는 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다.
-    * **월별 Content Analytics 행**. 보고에 사용할 수 있는 Content Analytics 행 수를 추적합니다. 보고 가능한 행은 수집된 행에서 수집 중에 건너뛰거나 삭제된 행을 뺀 것입니다. 보고 가능한 행은 과금 및 데이터 사용량에 대한 주요 지표로 사용됩니다.
+    * **[!UICONTROL 코어 Analytics 핵심 보고 가능 행]**. 현재 월을 기준으로 지난 13개월 동안 사용 가능한 Content Analytics 관련 행의 총 수와 전월 대비 백분율 변화입니다.  예: 2024년 2월 1일의 수는 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다.
+    * **[!UICONTROL 월별 Content Analytics 행]**. 보고에 사용할 수 있는 Content Analytics 행 수를 추적합니다. 보고 가능한 행은 수집된 행에서 수집 중에 건너뛰거나 삭제된 행을 뺀 것입니다. 보고 가능한 행은 과금 및 데이터 사용량에 대한 주요 지표로 사용됩니다.
 
   * 지난 13개월 동안 **[!UICONTROL Content Analytics 코어 보고 가능한 행]**&#x200B;을 표시하는 스택 세로 막대 시각화입니다.
 
@@ -645,35 +645,39 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
   +++
 
 
-### CJA B2B Edition 사용량
+### Customer Journey Analytics B2B Edition 사용량
 
-**[!UICONTROL CJA B2B edition 사용]** 인터페이스는 다음 지표를 사용합니다.
+**[!UICONTROL Customer Journey Analytics B2B edition 사용]** 인터페이스는 다음 지표를 사용합니다.
 
 | 지표 이름 | 설명 |
 |---|---|
-| **핵심 보고 가능 BPP** | 현재 달에 대해 지난 13개월 동안 사용할 수 있고 이전 달과 비교하여 백분율이 변경된 총 사업자 프로필 보고 가능 행 수입니다.  예를 들어 2024년 2월 1일에는 이 수치가 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프가 있는 사용 가능한 총 행 수를 보여 줍니다. |
-| **기록 보고 가능 BPP** | 현재 달에 13개월 이상 사용 가능하고 이전 달과 비교하여 백분율 변경이 있는 총 비즈니스 사용자 프로필 보고 가능 행 수입니다. 예: 2024년 2월 1일의 수는 2023년 1월 이전 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다. |
+| **보고 가능한 핵심 비즈니스 사용자 프로필** | 현재 달에 대해 지난 13개월 동안 사용할 수 있고 이전 달과 비교하여 백분율이 변경된 총 사업자 프로필 보고 가능 행 수입니다.  예를 들어 2024년 2월 1일에는 이 수치가 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프가 있는 사용 가능한 총 행 수를 보여 줍니다. |
+| **보고 가능한 사업가 프로필 내역** | 현재 달에 13개월 이상 사용 가능하고 이전 달과 비교하여 백분율 변경이 있는 총 비즈니스 사용자 프로필 보고 가능 행 수입니다. 예: 2024년 2월 1일의 수는 2023년 1월 이전 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다. |
+
+>[!IMPORTANT]
+>
+>보고된 사업가 프로필 번호는 각 연결에 대한 사업가 프로필의 합계입니다. 비즈니스 담당자 프로필은 연결 간에 중복 제거되지 않지만 가산됩니다.
 
 >[!NOTE]
 >
 >데이터는 2024년 7월부터 핵심, 과거 및 전체 기록에 대해 수집됩니다. 계정 관리자에게 이전 내역 데이터를 문의하십시오.
 >
 
-**[!UICONTROL CJA B2B edition 사용]** 인터페이스는 다음에 대한 하위 패널을 표시하는 패널 하나로 구성됩니다.
+**[!UICONTROL Customer Journey Analytics B2B edition 사용]** 인터페이스는 다음에 대한 하위 패널을 표시하는 패널 하나로 구성됩니다.
 
-+++ 핵심 보고 가능 BPP.
++++ 보고 가능한 핵심 비즈니스 사용자 프로필.
 
-**[!UICONTROL 핵심 보고 가능 BPP]** 하위 패널은 insight을 데이터 증가 및 수집 속도에 제공하면서 매월 시스템에 추가된 월별 핵심 보고 가능 사업자 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
+**[!UICONTROL 핵심 보고 가능한 사업가 프로필]** 하위 패널은 insight에 데이터 증가 및 수집 비율을 제공하여 매월 시스템에 추가된 월별 핵심 보고 가능한 사업가 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
 
-시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 BPP]** 및 **[!UICONTROL 내역 보고 가능한 BPP]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
+시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 사업가 프로필]** 및 **[!UICONTROL 과거 보고 가능한 사업가 프로필]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
 
 +++
 
-+++ 기록 보고 가능 BPP.
++++ 과거 보고 가능한 비즈니스 사용자 프로필.
 
-**[!UICONTROL 내역 보고 가능 BPP]** 하위 패널은 insight에 데이터 증가 및 수집 비율을 제공하여 매월 시스템에 추가된 월별 내역 보고 가능한 사업자 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
+**[!UICONTROL 과거 보고 가능한 사업자 프로필]** 하위 패널은 insight에 데이터 증가 및 수집 비율을 제공하여 매월 시스템에 추가된 월별 과거 보고 가능한 사업자 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
 
-시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 BPP]** 및 **[!UICONTROL 내역 보고 가능한 BPP]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
+시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 사업가 프로필]** 및 **[!UICONTROL 과거 보고 가능한 사업가 프로필]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
 
 +++
 
@@ -688,7 +692,6 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
   | **[!UICONTROL 보기 기준]** 옵션 | **[!UICONTROL 분류 기준]** 옵션 |
   |---|---|
   | **[!UICONTROL 연결]** | **[!UICONTROL -]** 및 **[!UICONTROL 데이터 세트]** |
-  | **[!UICONTROL 데이터 세트]** | **[!UICONTROL -]** |
   | **[!UICONTROL 샌드박스]** | **[!UICONTROL 연결]** |
   | **[!UICONTROL 태그]** | **[!UICONTROL 연결]** |
 
@@ -696,6 +699,24 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 +++
 
+
+#### 연결에 대한 비즈니스 사용자 프로필 보고
+
+간단한 보고서를 통해 Analysis Workspace의 단일 연결에 대한 대략적인 사업가 프로필을 얻을 수 있습니다.
+
+1. 이벤트 필터가 적용되지 않은 단일 연결에 대해 모든 이벤트를 포함하는 데이터 보기를 사용합니다.
+1. 자유 형식 테이블을 만듭니다.
+   1. **[!UICONTROL 월]** 차원을 사용합니다.
+   1. **[!UICONTROL 사람]** 지표를 사용합니다.
+   1. 데이터 세트별 세그먼테이션을 적용하여 데이터 세트별 비즈니스맨 프로필을 봅니다.
+
+
+   ![단일 연결에 대해 비즈니스맨 프로필을 보고하는 Workspace 프로젝트](assets/report-bpp-connection.png)
+
+다음과 같은 이유로 월별 **[!UICONTROL 사람]** 지표는 비즈니스 사용자 프로필과 일치합니다.
+
+* 계정 기반 연결에서 데이터가 수집되면 이벤트 데이터 세트에 있는 각 계정 + 사용자 쌍에 대한 고유 ID가 만들어집니다. 이 계정 + 사용자 쌍은 사용자 지표에 대한 사용자 식별자로 사용됩니다. 개인 ID가 두 개의 다른 계정에 연결되어 있는 경우 두 명의 사용자로 취급됩니다.
+* Analysis Workspace은 이벤트 수에 대해서만 보고하고 Adobe의 청구는 이벤트 데이터 세트만 봅니다.
 
 ### 스트리밍 미디어 사용량
 
