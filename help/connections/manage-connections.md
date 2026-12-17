@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 87%
+source-wordcount: '7300'
+ht-degree: 84%
 ---
 # 연결 관리 {#manage-connections}
 
@@ -87,10 +88,10 @@ ht-degree: 87%
 | **[!UICONTROL 데이터 세트]** | 연결의 일부인 데이터 세트에 대한 하나 이상의 링크. 데이터 세트 하이퍼링크를 선택하면 데이터 세트를 볼 수 있습니다. 선택한 연결에 더 많은 데이터 세트가 포함된 경우, **[!UICONTROL +*x* 자세히]**&#x200B;를 선택하여 **[!UICONTROL 데이터 세트 포함]** 패널을 표시합니다. 이 패널은 모든 데이터 세트에 대한 링크와 연결의 일부인 특정 데이터 세트를 ![검색](/help/assets/icons/Search.svg)하는 옵션을 보여 줍니다.<p>![데이터 세트 포함](assets/datasets-included.png)<p>데이터 세트 이름을 선택하여 Experience Platform 인터페이스의 새 탭에서 해당 데이터 세트를 엽니다. |
 | **[!UICONTROL 샌드박스]** | 이 연결이 데이터 세트를 가져오는 출처가 되는 [Experience Platform 샌드박스](https://experienceleague.adobe.com/ko/docs/experience-platform/sandbox/home). 이 샌드박스는 연결을 만들 때 선택한 것입니다. 연결이 저장되면 샌드박스를 변경할 수 없습니다. |
 | **[!UICONTROL 소유자]** | 연결을 만든 사람입니다. |
-| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)    **[!UICONTROL _x _켜짐]**&#x200B;새 데이터를 가져오도록 구성된 데이터 세트의 경우<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새 데이터를 가져오도록 구성되지 않은 데이터 세트의 경우. |
+| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)    **[!UICONTROL _x _켜짐]**새 데이터를 가져오도록 구성된 데이터 세트의 경우<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새 데이터를 가져오도록 구성되지 않은 데이터 세트의 경우. |
 | **[!UICONTROL 생성된 일자]** | 연결이 생성된 타임스탬프. |
 | **[!UICONTROL 마지막 수정일]** | 연결이 마지막으로 업데이트된 타임스탬프. |
-| **[!UICONTROL 채우기 데이터]** | 데이터 세트 전체의 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**&#x200B;데이터 세트 전체에서 실패한 채우기 수에 대해,<p>![상태 주황색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**&#x200B;데이터 세트 전체의 처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**&#x200B;데이터 세트에 대해 완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 연결에 있는 데이터 세트에 대해 채우기가 정의되지 않은 경우. |
+| **[!UICONTROL 채우기 데이터]** | 데이터 세트 전체의 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**데이터 세트 전체에서 실패한 채우기 수에 대해,<p>![상태 주황색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**데이터 세트 전체의 처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**데이터 세트에 대해 완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 연결에 있는 데이터 세트에 대해 채우기가 정의되지 않은 경우. |
 | **[!UICONTROL 통합]** | 연결에 대해 활성화된 모든 Experience Platform 애플리케이션을 표시합니다. |
 | **[!UICONTROL CJA에서 사용]** | Customer Journey Analytics에서 사용할 수 있도록 연결을 활성화했는지 여부를 표시합니다. |
 
@@ -307,9 +308,9 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 | **[!UICONTROL 데이터 세트 유형]** | [데이터 세트 유형](create-connection.md#dataset-types)입니다. 유형은 **[!UICONTROL 이벤트]**, **[!UICONTROL 프로필]**, **[!UICONTROL 조회]**, **[!UICONTROL 요약]**&#x200B;일 수 있습니다. 임시 또는 관계형 데이터 세트는 **[!UICONTROL (임시)]** 또는 **[!UICONTROL (관계형)]**&#x200B;로 식별됩니다. 예를 들어 **[!UICONTROL 이벤트(애드 혹)]** 또는 **[!UICONTROL 조회(관계형)]**&#x200B;입니다. |
 | **[!UICONTROL 결합됨]** | 데이터 세트가 [연결 UI에서 결합에 대해 활성화되면](/help/stitching/use-stitching-ui.md) 값은 **[!UICONTROL true]**&#x200B;입니다. 그렇지 않은 경우 값은 **[!UICONTROL false]**&#x200B;입니다. [결합 절차 요청](/help/stitching//use-stitching.md)의 결과로 생성된 결합된 데이터 세트는 이 테이블에서 결합된 것으로 식별되지 않으며 기본적으로 **[!UICONTROL false]** 값을 갖습니다. |
 | **[!UICONTROL 스키마]** | 해당 데이터 세트가 기반으로 삼는 Experience Platform 스키마입니다. |
-| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**&#x200B;새 데이터를 가져오도록 구성된 데이터 세트의 경우<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새 데이터를 가져오지 않도록 구성된 데이터 세트의 경우. |
-| **[!UICONTROL 데이터 변환]** | 해당 B2B 조회 데이터 세트의 변환 상태. 자세한 내용은 [B2B 조회를 위해 데이터 세트 변환](transform-datasets-b2b-lookups.md)을 참조하십시오.<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**&#x200B;변환이 가능한 해당 데이터 세트의 경우, <p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 변환이 가능하지 않은 해당 데이터 세트의 경우<p>**[!UICONTROL 없음]** 다른 모든 데이터 세트에는 변환이 적용되지 않는 경우. |
-| **[!UICONTROL 채우기 데이터]** | 데이터 세트의 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**&#x200B;실패한 채우기의 수에 대해,<p>![상태 빨간색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**&#x200B;처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**&#x200B;완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 채우기가 구성되지 않은 경우. |
+| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**새 데이터를 가져오도록 구성된 데이터 세트의 경우<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새 데이터를 가져오지 않도록 구성된 데이터 세트의 경우. |
+| **[!UICONTROL 데이터 변환]** | 해당 B2B 조회 데이터 세트의 변환 상태. 자세한 내용은 [B2B 조회를 위해 데이터 세트 변환](transform-datasets-b2b-lookups.md)을 참조하십시오.<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**변환이 가능한 해당 데이터 세트의 경우, <p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 변환이 가능하지 않은 해당 데이터 세트의 경우<p>**[!UICONTROL 없음]** 다른 모든 데이터 세트에는 변환이 적용되지 않는 경우. |
+| **[!UICONTROL 채우기 데이터]** | 데이터 세트의 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**실패한 채우기의 수에 대해,<p>![상태 빨간색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 채우기가 구성되지 않은 경우. |
 
 >[!IMPORTANT]
 >
@@ -333,9 +334,9 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 | [!BADGE BB2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 기본 ID 유형&#x200B;]** | 연결의 기본 ID 유형: 개인 기반 연결의 경우 **[!UICONTROL 개인]**, 계정 기반 연결의 경우 **[!UICONTROL 계정]**&#x200B;입니다. |
 | [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 컨테이너&#x200B;]** | 연결에 대해 구성된 컨테이너입니다. |
 | **[!UICONTROL 연결을 이용한 데이터 보기]** | 이 연결을 사용하는 데이터 보기입니다. |
-| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**&#x200B;새 데이터를 가져오기 위해 구성된 데이터 세트 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새로운 데이터 가져오기가 꺼진 데이터 세트 수에 대해. |
-| **[!UICONTROL 채우기 데이터]** | 데이터 세트에 대한 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**&#x200B;데이터 세트 전체에서 실패한 채우기 수에 대해,<p>![상태 빨간색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**&#x200B;데이터 세트 전체의 처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**&#x200B;데이터 세트에 대해 완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 연결에 있는 데이터 세트에 대해 채우기가 정의되지 않은 경우. |
-| **[!UICONTROL 데이터 변환]** | 해당 B2B 조회 데이터 세트의 변환 상태. 자세한 내용은 [B2B 조회를 위해 데이터 세트 변환](transform-datasets-b2b-lookups.md)을 참조하십시오.<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**&#x200B;변환이 가능한 데이터 세트 수에 대해. |
+| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**새 데이터를 가져오기 위해 구성된 데이터 세트 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새로운 데이터 가져오기가 꺼진 데이터 세트 수에 대해. |
+| **[!UICONTROL 채우기 데이터]** | 데이터 세트에 대한 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**데이터 세트 전체에서 실패한 채우기 수에 대해,<p>![상태 빨간색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**데이터 세트 전체의 처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**데이터 세트에 대해 완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 연결에 있는 데이터 세트에 대해 채우기가 정의되지 않은 경우. |
+| **[!UICONTROL 데이터 변환]** | 해당 B2B 조회 데이터 세트의 변환 상태. 자세한 내용은 [B2B 조회를 위해 데이터 세트 변환](transform-datasets-b2b-lookups.md)을 참조하십시오.<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**변환이 가능한 데이터 세트 수에 대해. |
 | **[!UICONTROL 작성자]** | 연결을 만든 사람의 이름. |
 | **[!UICONTROL 마지막 수정일]** | 연결에 대한 마지막 변경의 타임스탬프. |
 | **[!UICONTROL 마지막 수정자]** | 연결을 마지막으로 수정한 사람의 이름입니다. |
@@ -346,8 +347,8 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 | 세부 사항 | 설명 |
 | --- | --- |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 글로벌 계정 ID &#x200B;]** | 연결에 대한 글로벌 계정 ID로 지정한 ID입니다. 글로벌 계정 컨테이너가 구성된 계정 기반 연결에만 적용됩니다. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 계정 ID &#x200B;]** | 연결에 대한 계정 ID로 지정한 ID입니다. 글로벌 계정 컨테이너가 구성되지 않은 계정 기반 연결에만 적용됩니다. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 글로벌 계정 ID ]** | 연결에 대한 글로벌 계정 ID로 지정한 ID입니다. 글로벌 계정 컨테이너가 구성된 계정 기반 연결에만 적용됩니다. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/ko/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 계정 ID ]** | 연결에 대한 계정 ID로 지정한 ID입니다. 글로벌 계정 컨테이너가 구성되지 않은 계정 기반 연결에만 적용됩니다. |
 | **[!UICONTROL 개인 ID]** | 연결에 대한 개인 ID로 지정한 ID입니다. |
 | **[!UICONTROL 키]** | 조회 데이터 세트에 대해 지정한 키. |
 | **[!UICONTROL 일치하는 키]** | 조회 데이터 세트에 대해 지정한 일치하는 키. |
@@ -358,8 +359,8 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 | **[!UICONTROL 추가된 배치]** | 연결에 추가된 배치의 수입니다. |
 | **[!UICONTROL 삭제된 레코드]** | 선택한 날짜 범위 동안 연결에서 제거된 데이터 세트 레코드(행) 수입니다. |
 | **[!UICONTROL 마지막으로 추가됨]** | 연결에 추가된 최신 배치의 타임스탬프입니다. |
-| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**&#x200B;새 데이터를 가져오도록 구성된 데이터 세트의 경우<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새 데이터를 가져오지 않도록 구성된 데이터 세트의 경우. |
-| **[!UICONTROL 채우기 데이터]** | 데이터 세트의 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**&#x200B;실패한 채우기의 수에 대해,<p>![상태 빨간색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**&#x200B;처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**&#x200B;완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 채우기가 구성되지 않은 경우.<p>데이터 세트의 과거 백필 개요가 있는 대화 상자를 표시하려면 선택합니다. <img src="./assets/pastbackfill.svg" alt="이전 채우기" width="15"/> **[!UICONTROL 이전 채우기]**. |
+| **[!UICONTROL 새 데이터 가져오기]** | 데이터 세트에 대한 새 데이터 가져오기 상태: <p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _켜짐]**새 데이터를 가져오도록 구성된 데이터 세트의 경우<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _x 꺼짐_]** 새 데이터를 가져오지 않도록 구성된 데이터 세트의 경우. |
+| **[!UICONTROL 채우기 데이터]** | 데이터 세트의 채우기 데이터 상태.<p>![상태 빨간색](assets/status-red.svg)   **[!UICONTROL _x _채우기 실패]**실패한 채우기의 수에 대해,<p>![상태 빨간색](assets/status-orange.svg)   **[!UICONTROL _x _채우기 처리]**처리 채우기 수에 대해,<p>![상태 녹색](assets/status-green.svg)   **[!UICONTROL _x _채우기 완료]**완료된 채우기 수에 대해<p>![상태 회색](assets/status-gray.svg)   **[!UICONTROL _꺼짐_]** 채우기가 구성되지 않은 경우.<p>데이터 세트의 과거 백필 개요가 있는 대화 상자를 표시하려면 선택합니다. <img src="./assets/pastbackfill.svg" alt="이전 채우기" width="15"/> **[!UICONTROL 이전 채우기]**. |
 | **[!UICONTROL 데이터 소스 유형]** | 연결에 데이터 세트를 추가할 때 정의된 데이터 소스 유형입니다. |
 | **[!UICONTROL 데이터 세트 유형]** | [데이터 세트 유형](create-connection.md#dataset-types)입니다. 유형은 **[!UICONTROL 이벤트]**, **[!UICONTROL 프로필]**, **[!UICONTROL 조회]**, **[!UICONTROL 요약]**&#x200B;일 수 있습니다. 임시 또는 관계형 데이터 세트는 **[!UICONTROL (임시)]** 또는 **[!UICONTROL (관계형)]**&#x200B;로 식별됩니다. 예를 들어 **[!UICONTROL 이벤트(애드 혹)]** 또는 **[!UICONTROL 조회(관계형)]**&#x200B;입니다. |
 | **[!UICONTROL 스키마]** | 이 데이터 세트가 기반으로 삼는 Experience Platform 스키마. |
@@ -469,22 +470,22 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="핵심 사업자 프로필 보고 가능 행"
 >abstract="현재 월을 기준으로 지난 13개월 동안 사용 가능한 비즈니스 프로필 보고 가능 행의 총 수와 전월 대비 백분율 변화입니다.  예: 2024년 2월 1일의 수는 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다."
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="과거 비즈니스 프로필 보고 가능 행"
 >abstract="현재 월을 기준으로 지난 13개월 동안 사용 가능한 비즈니스 프로필 보고 가능 행의 총 수와 전월 대비 백분율 변화입니다. 예: 2024년 2월 1일의 수는 2023년 1월 이전 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="핵심 비즈니스 프로필 보고 가능 행"
 >abstract="핵심 비즈니스 프로필 보고 가능 행은 집계된 합계가 아닌 스냅샷 값입니다. 이러한 값은 선택한 날짜 범위의 마지막 달을 기준으로 동적으로 업데이트됩니다. 값은 선택된 달의 스냅샷을 반영합니다."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="과거 비즈니스 프로필 보고 가능 행"
 >abstract="과거 비즈니스 프로필 보고 가능 행은 집계된 합계가 아닌 스냅샷 값입니다. 이러한 값은 선택한 날짜 범위의 마지막 달을 기준으로 동적으로 업데이트됩니다. 값은 선택된 달의 스냅샷을 반영합니다."
 
@@ -512,26 +513,25 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 권한이 부여된 각 모듈에 대해 사용 세부 정보와 함께 축소 가능한 섹션을 사용할 수 있습니다.
 
-### CJA 사용량
+### Customer Journey Analytics 사용량
 
-**[!UICONTROL CJA 사용]** 인터페이스는 다음 지표를 사용합니다.
+
+**[!UICONTROL Customer Journey Analytics 사용]** 인터페이스는 다음 지표를 사용합니다.
 
 | 지표 이름 | 설명 |
 |---|---|
-| **내역 보고 가능 행** | 13개월 이상 기간에 대한 행의 수. |
-| **핵심 보고 가능 행** | 지난 13개월 동안의 행 수. |
+| **핵심 데이터 보고 가능 행** | 지난 13개월 동안의 행 수. |
+| **확장된 데이터 용량 행** | 13개월보다 오래된 기간 동안 사용할 수 있는 행 수입니다. |
+| **수집된 행** | 특정 기간 동안 수집되는 행 수입니다. |
 | **핵심 데이터 볼륨** | 디스크에 저장된 총 데이터 양입니다. |
 | **평균 행 크기** | 수집 및 저장되는 각 데이터 행에 사용된 평균 스토리지 양입니다. |
-| **수집된 행** | 특정 기간 동안 수집된 행의 수. |
-| **보고 가능한 행** | 특정 기간 동안 연결의 일부인 데이터 행의 수. |
-| **누적 행** | 특정 월까지 수집된 행의 수. |
 
 >[!NOTE]
 >
 >데이터는 2024년 7월부터 핵심, 과거 및 전체 기록에 대해 수집됩니다. 계정 관리자에게 이전 내역 데이터를 문의하십시오.
 >
 
-**[!UICONTROL CJA 사용]** 인터페이스는 두 개의 패널로 구성됩니다.
+**[!UICONTROL Customer Journey Analytics 사용]** 인터페이스는 두 개의 패널로 구성됩니다.
 
 * 다음을 표시하는 **[!UICONTROL 주요 사용 지표]** 패널:
 
@@ -608,8 +608,8 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
   * 다음에 대한 이전 달의 총 및 백분위 변경 사항을 표시하는 두 가지 요약 시각화:
 
-    * **[!UICONTROL 핵심 분석 보고 가능한 행]**. 현재 월을 기준으로 지난 13개월 동안 사용 가능한 Content Analytics 관련 행의 총 수와 전월 대비 백분율 변화입니다.  예: 2024년 2월 1일의 수는 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다.
-    * **월별 Content Analytics 행**. 보고에 사용할 수 있는 Content Analytics 행 수를 추적합니다. 보고 가능한 행은 수집된 행에서 수집 중에 건너뛰거나 삭제된 행을 뺀 것입니다. 보고 가능한 행은 과금 및 데이터 사용량에 대한 주요 지표로 사용됩니다.
+    * **[!UICONTROL 코어 Analytics 핵심 보고 가능 행]**. 현재 월을 기준으로 지난 13개월 동안 사용 가능한 Content Analytics 관련 행의 총 수와 전월 대비 백분율 변화입니다.  예: 2024년 2월 1일의 수는 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다.
+    * **[!UICONTROL 월별 Content Analytics 행]**. 보고에 사용할 수 있는 Content Analytics 행 수를 추적합니다. 보고 가능한 행은 수집된 행에서 수집 중에 건너뛰거나 삭제된 행을 뺀 것입니다. 보고 가능한 행은 과금 및 데이터 사용량에 대한 주요 지표로 사용됩니다.
 
   * 지난 13개월 동안 **[!UICONTROL Content Analytics 코어 보고 가능한 행]**&#x200B;을 표시하는 스택 세로 막대 시각화입니다.
 
@@ -645,35 +645,39 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
   +++
 
 
-### CJA B2B Edition 사용량
+### Customer Journey Analytics B2B Edition 사용량
 
-**[!UICONTROL CJA B2B edition 사용]** 인터페이스는 다음 지표를 사용합니다.
+**[!UICONTROL Customer Journey Analytics B2B edition 사용]** 인터페이스는 다음 지표를 사용합니다.
 
 | 지표 이름 | 설명 |
 |---|---|
-| **핵심 보고 가능 BPP** | 현재 달에 대해 지난 13개월 동안 사용할 수 있고 이전 달과 비교하여 백분율이 변경된 총 사업자 프로필 보고 가능 행 수입니다.  예를 들어 2024년 2월 1일에는 이 수치가 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프가 있는 사용 가능한 총 행 수를 보여 줍니다. |
-| **기록 보고 가능 BPP** | 현재 달에 13개월 이상 사용 가능하고 이전 달과 비교하여 백분율 변경이 있는 총 비즈니스 사용자 프로필 보고 가능 행 수입니다. 예: 2024년 2월 1일의 수는 2023년 1월 이전 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다. |
+| **보고 가능한 핵심 비즈니스 사용자 프로필** | 현재 달에 대해 지난 13개월 동안 사용할 수 있고 이전 달과 비교하여 백분율이 변경된 총 사업자 프로필 보고 가능 행 수입니다.  예를 들어 2024년 2월 1일에는 이 수치가 2023년 1월부터 2024년 1월까지의 이벤트 타임스탬프가 있는 사용 가능한 총 행 수를 보여 줍니다. |
+| **보고 가능한 사업가 프로필 내역** | 현재 달에 13개월 이상 사용 가능하고 이전 달과 비교하여 백분율 변경이 있는 총 비즈니스 사용자 프로필 보고 가능 행 수입니다. 예: 2024년 2월 1일의 수는 2023년 1월 이전 이벤트 타임스탬프에서 사용 가능한 합계 행을 보여 줍니다. |
+
+>[!IMPORTANT]
+>
+>보고된 사업가 프로필 번호는 각 연결에 대한 사업가 프로필의 합계입니다. 비즈니스 담당자 프로필은 연결 간에 중복 제거되지 않지만 가산됩니다.
 
 >[!NOTE]
 >
 >데이터는 2024년 7월부터 핵심, 과거 및 전체 기록에 대해 수집됩니다. 계정 관리자에게 이전 내역 데이터를 문의하십시오.
 >
 
-**[!UICONTROL CJA B2B edition 사용]** 인터페이스는 다음에 대한 하위 패널을 표시하는 패널 하나로 구성됩니다.
+**[!UICONTROL Customer Journey Analytics B2B edition 사용]** 인터페이스는 다음에 대한 하위 패널을 표시하는 패널 하나로 구성됩니다.
 
-+++ 핵심 보고 가능 BPP.
++++ 보고 가능한 핵심 비즈니스 사용자 프로필.
 
-**[!UICONTROL 핵심 보고 가능 BPP]** 하위 패널은 insight을 데이터 증가 및 수집 속도에 제공하면서 매월 시스템에 추가된 월별 핵심 보고 가능 사업자 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
+**[!UICONTROL 핵심 보고 가능한 사업가 프로필]** 하위 패널은 insight에 데이터 증가 및 수집 비율을 제공하여 매월 시스템에 추가된 월별 핵심 보고 가능한 사업가 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
 
-시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 BPP]** 및 **[!UICONTROL 내역 보고 가능한 BPP]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
+시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 사업가 프로필]** 및 **[!UICONTROL 과거 보고 가능한 사업가 프로필]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
 
 +++
 
-+++ 기록 보고 가능 BPP.
++++ 과거 보고 가능한 비즈니스 사용자 프로필.
 
-**[!UICONTROL 내역 보고 가능 BPP]** 하위 패널은 insight에 데이터 증가 및 수집 비율을 제공하여 매월 시스템에 추가된 월별 내역 보고 가능한 사업자 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
+**[!UICONTROL 과거 보고 가능한 사업자 프로필]** 하위 패널은 insight에 데이터 증가 및 수집 비율을 제공하여 매월 시스템에 추가된 월별 과거 보고 가능한 사업자 프로필 레코드의 총 수를 측정합니다. 하위 패널은 이번 달의 총 수집된 행 수와 이전 달과의 변화에 대한 요약을 제공합니다.
 
-시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 BPP]** 및 **[!UICONTROL 내역 보고 가능한 BPP]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
+시각화의 데이터 포인트 위로 마우스를 가져가면 **[!UICONTROL 핵심 보고 가능한 사업가 프로필]** 및 **[!UICONTROL 과거 보고 가능한 사업가 프로필]**&#x200B;에 모두 적용되는 세부 정보가 있는 팝업을 표시할 수 있습니다. ![캘린더](/help/assets/icons/Calendar.svg)를 사용하여 시간 범위를 선택합니다.
 
 +++
 
@@ -688,7 +692,6 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
   | **[!UICONTROL 보기 기준]** 옵션 | **[!UICONTROL 분류 기준]** 옵션 |
   |---|---|
   | **[!UICONTROL 연결]** | **[!UICONTROL -]** 및 **[!UICONTROL 데이터 세트]** |
-  | **[!UICONTROL 데이터 세트]** | **[!UICONTROL -]** |
   | **[!UICONTROL 샌드박스]** | **[!UICONTROL 연결]** |
   | **[!UICONTROL 태그]** | **[!UICONTROL 연결]** |
 
@@ -696,6 +699,24 @@ Customer Journey Analytics에서 연결을 제거하려면 다음과 같은 작�
 
 +++
 
+
+#### 연결에 대한 비즈니스 사용자 프로필 보고
+
+간단한 보고서를 통해 Analysis Workspace의 단일 연결에 대한 대략적인 사업가 프로필을 얻을 수 있습니다.
+
+1. 이벤트 필터가 적용되지 않은 단일 연결에 대해 모든 이벤트를 포함하는 데이터 보기를 사용합니다.
+1. 자유 형식 테이블을 만듭니다.
+   1. **[!UICONTROL 월]** 차원을 사용합니다.
+   1. **[!UICONTROL 사람]** 지표를 사용합니다.
+   1. 데이터 세트별 세그먼테이션을 적용하여 데이터 세트별 비즈니스맨 프로필을 봅니다.
+
+
+   ![단일 연결에 대해 비즈니스맨 프로필을 보고하는 Workspace 프로젝트](assets/report-bpp-connection.png)
+
+다음과 같은 이유로 월별 **[!UICONTROL 사람]** 지표는 비즈니스 사용자 프로필과 일치합니다.
+
+* 계정 기반 연결에서 데이터가 수집되면 이벤트 데이터 세트에 있는 각 계정 + 사용자 쌍에 대한 고유 ID가 만들어집니다. 이 계정 + 사용자 쌍은 사용자 지표에 대한 사용자 식별자로 사용됩니다. 개인 ID가 두 개의 다른 계정에 연결되어 있는 경우 두 명의 사용자로 취급됩니다.
+* Analysis Workspace은 이벤트 수에 대해서만 보고하고 Adobe의 청구는 이벤트 데이터 세트만 봅니다.
 
 ### 스트리밍 미디어 사용량
 
